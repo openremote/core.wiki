@@ -10,7 +10,7 @@ OpenRemote includes consoles for iOS and Android. The current apps we are hostin
 You can try out the app, using the demo environment:
 
 ![](https://github.com/openremote/Documentation/blob/master/manuscript/figures/Mobile%20app%20for%20OpenRemote%20Demo.png)
-_Use the OpenRemote app on the Appstore and Google Play Store to access the demo and use location and push notification_
+_Use the OpenRemote app on the Appstore and Google Play Store to access the demo and try out rules with geofences and push notification. Note that you have to create the rules while logged in on desktop._
 
 Once you come to the login page, you are accessing the Manager UI and seeing the mobile version.
 
