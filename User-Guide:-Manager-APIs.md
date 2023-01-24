@@ -18,7 +18,7 @@ This is the traditional request response API with live documentation available v
 ## WS (Websocket) API
 This is a publish subscribe API that is event based, where events are of type [SharedEvent](https://github.com/openremote/openremote/blob/master/model/src/main/java/org/openremote/model/event/shared/SharedEvent.java). Authentication is done using `Authorization` query parameter with a valid access token obtained from the token endpoint. The realm of the authenticating user must also be included as an `Auth-Realm` query parameter.
 
-* URL: `/websocket/events?Auth-Realm={realm}&Authorization={accessToken}`
+* URL: `/websocket/events?Realm={realm}&Authorization={Bearer accessToken}`
 
 ### Subscriptions
 A subscription is created by sending an [EventSubscription](https://github.com/openremote/openremote/blob/master/model/src/main/java/org/openremote/model/event/shared/EventSubscription.java) as `JSON` prefixed with `SUBSCRIBE:`. When a subscribe message is sent then the server will determine if the requesting user is authorised to make such a subscription and if so then the manager will reply with the same subscription `JSON` object but prefixed with `SUBSCRIBED:`, if the user is not authorised then the subscription `JSON` object will be returned but prefixed with `UNAUTHORIZED:`.
