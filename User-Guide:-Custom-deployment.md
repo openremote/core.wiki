@@ -26,13 +26,13 @@ Now you can make customizations to your custom deployment. Each section will hav
 - [Custom domain](#custom-domain)
 
 ## Manager app configuration (/deployment/manager/app)
-The manager app can be customized to fit you brand. You can for example change the colours and logos, exclude asset types from the Add asset dialog and Rules page, make map markers react to attribute changes, and rearrange attributes in separate panels on the Assets page.
+The manager app can be customised to fit you brand. You can for example change the colours and logos (white labeling), exclude asset types from the Add asset dialog and Rules page, make map markers react to attribute changes, and rearrange attributes in separate panels on the Assets page. These settings are also available directly in the manager app, under 'settings/appearance'.  
 For more details view ['Configuring the Manager UI'](https://github.com/openremote/openremote/wiki/User-Guide:-Configuring-the-Manager-UI).
 
 **NOTE:** Most of the changes made in the manager_config.json will not be visible to the default 'admin' user (aka the 'Superuser'). This is because that user should not be restricted by what is set in the manager_config. Please create a new user to verify the changes made with the manager config.
 
 ## Asset type (/model)
-Create your own asset type that fits your product. In the asset type you define its name, icon, and color, and set it's attributes with configuration items (called meta items in the code). If you need some inspiration, you can look at OpenRemote's [default asset types](https://github.com/openremote/openremote/tree/master/model/src/main/java/org/openremote/model/asset/impl).
+Create your own asset type that fits your product. In the asset type you define its name, icon, and color, and set its attributes with configuration items (called meta items in the code). If you need some inspiration, you can look at OpenRemote's [default asset types](https://github.com/openremote/openremote/tree/master/model/src/main/java/org/openremote/model/asset/impl).
 
 ## Agents & Protocols (/agent)
 Protocols are a main extension point of OpenRemote, they translate the messages from and to external systems into reads and writes of the assets and attribute values used by OpenRemote. When creating an [agent asset](https://github.com/openremote/openremote/wiki/Developer-Guide%3A-Connecting-Protocol-adaptors-with-Agents), you can create protocol configurations, which are a special type of attribute. Each agent attribute that is a protocol configuration then automatically gets its own instance of the protocol you have selected.
