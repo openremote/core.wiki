@@ -26,8 +26,7 @@ Now you can make customizations to your custom deployment. Each section will hav
 - [Custom domain](#custom-domain)
 
 ## Manager app configuration (/deployment/manager/app)
-The manager app can be customised to fit you brand. You can for example change the colours and logos (white labeling), exclude asset types from the Add asset dialog and Rules page, make map markers react to attribute changes, and rearrange attributes in separate panels on the Assets page. These settings are also available directly in the manager app, under 'settings/appearance'.  
-For more details view ['Configuring the Manager UI'](https://github.com/openremote/openremote/wiki/User-Guide:-Configuring-the-Manager-UI).
+The manager app can be customised to fit you brand. You can for example change the colours and logos (white labeling), exclude asset types from the Add asset dialog and Rules page, make map markers react to attribute changes, and rearrange attributes in separate panels on the Assets page. These settings are also available directly in the manager app, under 'settings/appearance'. For more details view ['Configuring the Manager UI'](https://github.com/openremote/openremote/wiki/User-Guide:-Configuring-the-Manager-UI).
 
 **NOTE:** Most of the changes made in the manager_config.json will not be visible to the default 'admin' user (aka the 'Superuser'). This is because that user should not be restricted by what is set in the manager_config. Please create a new user to verify the changes made with the manager config.
 
