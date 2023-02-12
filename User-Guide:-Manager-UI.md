@@ -134,6 +134,7 @@ As an admin user of the system who can access all realms, you have the option to
 The Insights page (see figure 11) allows you to create multiple dashboards. You can:
 * Share dashboards with other users or keep your dashboard private. 
 * Define the dashboard behaviour for different screen sizes and optimise the design for a specific screen.
+* Use four types of widgets (or extend with your own): Chart, KPI, Gauge, and Map.
 
 <kbd>![](https://user-images.githubusercontent.com/11444149/203108105-563f030c-3def-46f2-be1f-41c440e83bb7.png)</kbd>
 _Figure 11. The Insights view of the Demo Smart City, showing a dashboard with the three different types of widgets._
@@ -204,7 +205,7 @@ _Figure 18. Auto provisioning of devices_
 
 ## Appearance
 
-You can restyle any realm in OpenRemote (go to settings/appearance). You can change the logo's, use different colours, change the title and default language, or set and change the menu items. More advanced settings like visible asset and agent types on the asset and rules page, can be configured directly in a JSON file. For the options available in the JSON file and an example, check out [Configuring the Manager UI](https://github.com/openremote/openremote/wiki/User-Guide%3A-Configuring-the-Manager-UI).
+You can restyle any realm in OpenRemote (go to settings/appearance) and adjust the map views. You can change the logo's, use different colours, change the title and default language, or set and change the menu items. More advanced settings like visible asset and agent types on the asset and rules page, can be configured directly in a JSON file. For the options available in the JSON file and an example, check out [Configuring the Manager UI](https://github.com/openremote/openremote/wiki/User-Guide%3A-Configuring-the-Manager-UI). For the maps you can set the centerpoint, zoom levels and boundaries.
 
 <kbd>![](https://user-images.githubusercontent.com/11444149/208919454-f3b2c100-04a4-4148-9779-f55f06c136c0.png)</kbd>
 _Figure 19. Appearance settings allow white labeling of your OpenRemote manager_
