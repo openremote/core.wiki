@@ -43,7 +43,7 @@ The managersetup is used to prepare assets and attributes. For inspiration see t
 
 ## Map (/deployment/map)
 You can set your own map and its styling by adding them to the deployment directory. Read more about setting up your map: [[Working on maps|Developer Guide: Working on maps]]. \
-Once you have the map file, you can download and customize [mapsettings.json](https://github.com/openremote/openremote/blob/master/manager/src/map/mapsettings.json) to adjust the centerpoint, boundaries, zoomlevel and styling. \
+Once you have the map file, you can download and customize [mapsettings.json](https://github.com/openremote/openremote/blob/master/manager/src/map/mapsettings.json) to adjust the centerpoint, boundaries, zoomlevel and styling or you can change these directly in the manager app, under 'settings/appearance'. \
 If you want to fully customize styling, you can use [Mapbox Studio](https://www.mapbox.com/mapbox-studio) to create your style and copy it into mapsettings.
 
 ## Apps (/ui/app)
