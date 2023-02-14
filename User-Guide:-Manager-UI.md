@@ -136,8 +136,8 @@ The Insights page (see figure 11) allows you to create multiple dashboards. You 
 * Define the dashboard behaviour for different screen sizes and optimise the design for a specific screen.
 * Use four types of widgets (or extend with your own): Chart, KPI, Gauge, and Map.
 
-<kbd>![](https://user-images.githubusercontent.com/11444149/218694300-2ca1f80b-b76d-49eb-ba46-55a6c18e5ce6.png)</kbd>
-_Figure 11. The Insights view of the Demo Smart City, showing a dashboard with the three different types of widgets._
+<kbd>![](https://user-images.githubusercontent.com/11444149/218694951-2534b19c-73a4-496d-a82d-9df982f3862c.png)</kbd>
+_Figure 11. The Insights view of the Demo Smart City, showing a dashboard with the four different types of widgets._
 
 # Settings and access
 
