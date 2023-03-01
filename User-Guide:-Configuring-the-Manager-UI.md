@@ -3,7 +3,9 @@ The settings option 'Appearance' can be used in a [custom deployment](https://gi
 In this user guide we will use an example JSON manager_config and give a short description of each section you could include. Note that some pages have a default config that you can overwrite using the manager_config.
 
 **Note:** if you are logged in as the default 'admin' user (a super user) most of these styling changes will _not_ be shown. This is to make sure the 'admin' user has all functionality available to them.  
-**Make sure to log in as a different user to see all effects of the manager_config.** 
+
+$\color{#D29922}\textsf{\Large\&#x26A0;\kern{0.4cm}\normalsize Warning:}$
+**Make sure to log in as a different user than the admin user to see all effects of the manager_config.** 
 
 ***
 
