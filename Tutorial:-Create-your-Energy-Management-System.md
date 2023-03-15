@@ -88,7 +88,7 @@ Another option is to turn on the attribute 'Set wind actual value with forecast'
 
 To connect electricity consuming devices. You can connect several energy meters by an 'Electricity Consumer Asset', as child of the Optimisation Asset. Similar as before you should connect the 'Power' and 'Energy Total Import' to your meters by using any of the existing [Agent Protocol options](https://github.com/openremote/openremote/wiki/User-Guide%3A-Agent-Overview).
 
-#### Forecast
+#### Forecast service
 
 For the electricity consuming devices you also need the forecasted power. You can enable this by adding the configuration item 'Forecast'. This service will take an exponential weighted moving average, based on your preferences. See [Time series forecasting](https://github.com/openremote/openremote/wiki/User-Guide:-Forecasting).
 
