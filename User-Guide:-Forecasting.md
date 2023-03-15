@@ -13,6 +13,17 @@ To add this forecast and store it, you can add the two configuration items 'Has 
 - Forecast period: the intervals at which the forecasted values are calculated ("PT1H" calculates a data point for every hour in the future)
 - Forecast count: the number of data point calculated (can be an integer of 1 or higher, 24 means 24 hours if the Forecast period is 1)
 
+An example to be filled in for the 'Forecast' configuration:
+```JSON
+{
+  "type": "wea",
+  "pastPeriod": "P7D",
+  "pastCount": 4,
+  "forecastPeriod": "PT1H",
+  "forecastCount": 24
+}
+```
+
 # See Also
 - [Custom Deployment](https://github.com/openremote/openremote/wiki/User-Guide%3A-Custom-deployment)
 - [Setting up an IDE](https://github.com/openremote/openremote/wiki/Developer-Guide%3A-Setting-up-an-IDE)
