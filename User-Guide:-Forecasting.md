@@ -7,7 +7,7 @@ Additional energy domain specific forecasting for power generation of solar pane
 In many cases you have data with a repeating daily or weekly pattern. Examples are the temperature in a room (similar every day at the same time) or number of occupied office parking places (similar every weekday at the same time). For those types of time series data, you can apply  forecasting for attributes. 
 
 To add this forecast and store it, you can add the two configuration items 'Has predicted data points' and 'Forecast'. For the 'Forecast' you will need to add five parameters in a JSON format:
-- Type: the method applied: currently only weighted exponential averaging ("wea")
+- Type: the method applied, currently only weighted exponential averaging is available ("wea")
 - Past period: the length of the period(s) in the past used for calculating the forecast ("P1D" for 24 hours or "P7D" for 7 days)
 - Past count": the number past periods taken into account (can be an integer of 1 or higher, 1 means it takes the value of one past period back)
 - Forecast period: the intervals at which the forecasted values are calculated ("PT1H" calculates a data point for every hour in the future)
