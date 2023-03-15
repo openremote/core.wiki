@@ -25,6 +25,4 @@ An example to be filled in for the 'Forecast' configuration:
 ```
 
 # See Also
-- [Custom Deployment](https://github.com/openremote/openremote/wiki/User-Guide%3A-Custom-deployment)
-- [Setting up an IDE](https://github.com/openremote/openremote/wiki/Developer-Guide%3A-Setting-up-an-IDE)
-- [Working on the UI](Developer-Guide%3A-Working-on-the-UI)
+- [Tutorial: Create your Energy Management System](https://github.com/openremote/openremote/wiki/Tutorial%3A-Create-your-Energy-Management-System)
