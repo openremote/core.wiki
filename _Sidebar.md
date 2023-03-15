@@ -46,12 +46,13 @@
 * [[Manager APIs, MQTT, WS, HTTP|User Guide: Manager APIs]]
 
 
-### Rules Engine
+### Rules and forecasting
 
 * [[Create Rules|User-Guide:-Create Rules]]
 * [[When-Then Rules|User-Guide:-Use WHEN-THEN Rules]]
 * [[Flow Rules|User-Guide:-Use Flow Rules]]
 * [[Groovy Rules|User-Guide:-Create Rules with Groovy Editor]]
+* [[Forecasting|User-Guide:-Forecasting]]
 
 
 ### Identity & Security
