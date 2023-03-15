@@ -17,7 +17,7 @@ An example to be filled in for the 'Forecast' configuration:
 ```JSON
 {
   "type": "wea",
-  "pastPeriod": "P7D",
+  "pastPeriod": "P1D",
   "pastCount": 4,
   "forecastPeriod": "PT1H",
   "forecastCount": 24
