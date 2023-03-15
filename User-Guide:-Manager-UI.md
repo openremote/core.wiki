@@ -47,8 +47,9 @@ While in `Edit asset` mode you can expand each attribute, which gives you the op
 | `Access restricted read` | Restricted users can read if they have read attribute access to the asset |
 | `Access restricted write` | Restricted users can write if they have write attribute access to the asset |
 | `Data points max age days` | Time period for data to be stored |
+| `Forecast` | Used in combination with 'Store data points' to forecast values, see [composition and options](https://github.com/openremote/openremote/wiki/User-Guide:-Forecasting) |
 | `Label` | Adds a friendly name, replacing the default name |
-| `Read only` | Data can not be filled via UI, only by agents or rules. |
+| `Read only` | Data can not be filled via UI, only by agents or rules |
 | `Rule state` | Adds attribute as option to select in rules, on lefthand side |
 | `Rule reset immediate` | Allows rule to retrigger immediately. Can be useful for event based data |
 | `Show on dashboard` | Used in combination with 'location' will display asset on the Map view |
