@@ -38,8 +38,8 @@ Protocols are a main extension point of OpenRemote, they translate the messages 
 
 ## Setup code (/setup)
 Define which assets and rules should be present when you deploy your project. You can set attribute values and their configuration items, add realms and users, and create a structure of assets.\
-The keycloaksetup is used to prepare realms and users. For inspiration see the [keycloak setup](https://github.com/openremote/openremote/blob/master/setup/src/main/java/org/openremote/setup/demo/KeycloakDemoSetup.java) of the demo.\
-The managersetup is used to prepare assets and attributes. For inspiration see the [manager setup](https://github.com/openremote/openremote/blob/master/setup/src/main/java/org/openremote/setup/demo/ManagerDemoSetup.java) of the demo.
+The keycloaksetup is used to prepare realms and users. For inspiration see the [keycloak setup](https://github.com/openremote/openremote/blob/master/setup/src/demo/java/org/openremote/setup/demo/KeycloakDemoSetup.java) of the demo.\
+The managersetup is used to prepare assets and attributes. For inspiration see the [manager setup](https://github.com/openremote/openremote/blob/master/setup/src/demo/java/org/openremote/setup/demo/ManagerDemoSetup.java) of the demo.
 
 ## Map (/deployment/map)
 You can set your own map and its styling by adding them to the deployment directory. Read more about setting up your map: [[Working on maps|Developer Guide: Working on maps]]. \
