@@ -11,14 +11,14 @@ Replace `<PROJECT_NAME>` with value used when creating the container with `docke
 `docker cp <PROJECT_NAME>_postgresql_1:/deployment/datapoints.csv ./`
 
 ## Backup/Restore OpenRemote DB
-* Create backup: `docker exec or-postgresql-1 ash -c "pg_dump -Fc openremote > /db.bak"`
+* Create backup: `docker exec or-postgresql-1 bash -c "pg_dump -Fc openremote > /db.bak"`
 * Copy to the docker host: `docker cp or-postgresql-1:/db.bak ~/`
 * SCP the backup off the source server onto the destination server
 * On the destination server stop the manager and keycloak containers then copy backup into the postgresql container: `docker cp db.bak or-postgresql-1:/`
-* Drop existing DB: `docker exec or-postgresql-1 ash -c "dropdb openremote"`
-* Create new DB: `docker exec or-postgresql-1 ash -c "createdb openremote"`
+* Drop existing DB: `docker exec or-postgresql-1 bash -c "dropdb openremote"`
+* Create new DB: `docker exec or-postgresql-1 bash -c "createdb openremote"`
 * Add POSTGIS extension: `docker exec or-postgresql-1 psql -U postgres -d openremote -c "CREATE EXTENSION postgis;"`
-* Restore the backup: `docker exec or-postgresql-1 ash -c "pg_restore --verbose -U postgres -d openremote /db.bak"`
+* Restore the backup: `docker exec or-postgresql-1 bash -c "pg_restore --verbose -U postgres -d openremote /db.bak"`
 
 ## Restart exited containers (without using `docker-compose up`)
 If the containers are exited then they can be restarted using the `docker` command, the startup order is important:
