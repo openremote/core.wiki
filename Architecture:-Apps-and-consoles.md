@@ -6,7 +6,7 @@ A frontend application that optionally consumes the OR APIs; same meaning as OAu
 This is the application used to load the client and can be thought of as a wrapper around a client e.g. Web Browser, Android/iOS App. Generally this is an application capable of loading a web view that renders the client. A console could be hardcoded to a specific realm and client or it could be more configurable depending on requirements. A web browser requires no installation where as Android/iOS consoles are pre-compiled and distributed.
 
 # Console/app interaction
-Apps and consoles exchange information using the API described below which consists of `providers`, a `provider` is a piece of functionality that the console provides to the app, messages can be sent bidirectionally between the console and app. The Android and iOS consoles implement a standard mechanism for this communication and when running an app in the Web Browser the `@opneremote/core` component handles communication and also implements a limited subset of `providers` (e.g. `push`). The console is accessed via the `console` property on the `@openremote/core` component but it is also exported globally as `OpenRemoteConsole`:
+Apps and consoles exchange information using the API described below which consists of `providers`, a `provider` is a piece of functionality that the console provides to the app, messages can be sent bidirectionally between the console and app. The Android and iOS consoles implement a standard mechanism for this communication and when running an app in the Web Browser the `@openremote/core` component handles communication and also implements a limited subset of `providers` (e.g. `push`). The console is accessed via the `console` property on the `@openremote/core` component but it is also exported globally as `OpenRemoteConsole`:
 ```
 import openremote from "@openremote/core";
 openremote.init(...).then(()=> {
@@ -24,7 +24,7 @@ Console build and deployment will depend on the specific tools and platform used
 1. Console is 'launched' (e.g. typing URL in browser or opening the app)
 1. Console then displays a splash screen indicating that the client is loading
 1. App is loaded and the URL should include query parameters to instruct the `@openremote/core` component what functionality they wish to provide to the client (see the Console/app API below)
-1. The app will initialise the console  and the console must reply to the app as required by the API (see the Console/app API below)
+1. The app will initialise the console and the console must reply to the app as required by the API (see the Console/app API below)
 1. If the app has set `consoleAutoEnable: false` when initialising the `@openremote/core` component then the console must listen for the `OREvent.CONSOLE_INIT` event and then it can enable each `provider` that it is providing to the app; once all `providers` are enabled (excluding those that have been explicitly `disabled` by the user or some other mechanism) then the `OREvent.CONSOLE_READY` event is raised
 
 Once the console is ready it is automatically registered with the manager backend by sending a `ConsoleRegistration` object, for example:
