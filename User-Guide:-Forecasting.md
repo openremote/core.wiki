@@ -23,6 +23,16 @@ An example to be filled in for the 'Forecast' configuration:
   "forecastCount": 24
 }
 ```
+Note that the definitions for time use ISO8601 standards:
+For "pastPeriod" the representation for
+- Y is the year designator that follows the value for the number of calendar years.
+- M is the **month** designator that follows the value for the number of calendar months.
+- W is the week designator that follows the value for the number of weeks.
+- D is the day designator that follows the value for the number of calendar days.
+For "forecastPeriod" the representation for
+- H is the hour designator that follows the value for the number of hours.
+- M is the **minute** designator that follows the value for the number of minutes.
+- S is the second designator that follows the value for the number of seconds.
 
 # See Also
 - [Tutorial: Create your Energy Management System](https://github.com/openremote/openremote/wiki/Tutorial%3A-Create-your-Energy-Management-System)
