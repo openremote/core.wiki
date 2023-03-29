@@ -11,14 +11,20 @@ Replace `<PROJECT_NAME>` with value used when creating the container with `docke
 `docker cp <PROJECT_NAME>_postgresql_1:/deployment/datapoints.csv ./`
 
 ## Backup/Restore OpenRemote DB
-* Create backup: `docker exec or-postgresql-1 bash -c "pg_dump -Fc openremote > /db.bak"`
-* Copy to the docker host: `docker cp or-postgresql-1:/db.bak ~/`
+* Create backup: `docker exec or-postgresql-1 pg_dump -Fc openremote -f /tmp/db.bak`
+* Copy to the docker host: `docker cp or-postgresql-1:/tmp/db.bak ~/`
 * SCP the backup off the source server onto the destination server
-* On the destination server stop the manager and keycloak containers then copy backup into the postgresql container: `docker cp db.bak or-postgresql-1:/`
-* Drop existing DB: `docker exec or-postgresql-1 bash -c "dropdb openremote"`
-* Create new DB: `docker exec or-postgresql-1 bash -c "createdb openremote"`
-* Add POSTGIS extension: `docker exec or-postgresql-1 psql -U postgres -d openremote -c "CREATE EXTENSION postgis;"`
-* Restore the backup: `docker exec or-postgresql-1 bash -c "pg_restore --verbose -U postgres -d openremote /db.bak"`
+* On the destination server stop the manager and keycloak containers and any project specific containers that are using the DB: `docker stop or-manager-1 or-keycloak-1`
+* Copy backup into the postgresql container: `docker cp db.bak or-postgresql-1:/tmp/`
+* Drop existing DB: `docker exec or-postgresql-1 dropdb openremote`
+* Create new DB: `docker exec or-postgresql-1 createdb openremote`
+* Add POSTGIS extension: `docker exec or-postgresql-1 psql -U postgres -d openremote -c "CREATE EXTENSION IF NOT EXISTS postgis;"`
+* Add Timescale DB extension: `docker exec or-postgresql-1 psql -U postgres -d openremote -c "CREATE EXTENSION IF NOT EXISTS timescaledb;"`
+* Restore the backup: `docker exec or-postgresql-1 pg_restore --verbose -U postgres -d openremote /tmp/db.bak`
+* Run timescale DB restore command: `docker exec or-postgresql-1 psql -U postgres -d openremote -c "SELECT timescaledb_post_restore();"`
+* Start the stopped containers: `docker start or-keycloak-1 or-manager-1`
+
+For more details related to TimescaleDB backup/restore see [here](https://docs.timescale.com/timescaledb/latest/how-to-guides/backup-and-restore/pg-dump-and-restore/).
 
 ## Restart exited containers (without using `docker-compose up`)
 If the containers are exited then they can be restarted using the `docker` command, the startup order is important:
