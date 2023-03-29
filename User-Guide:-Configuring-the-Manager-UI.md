@@ -252,15 +252,15 @@ This configures how the markers behave. They can either change their colour base
       "type": "range",
       "ranges": [
         {
-          "max": 50,
+          "min": 0,
           "colour": "39B54A"
         },
         {
-          "max": 80,
+          "min": 50,
           "colour": "F7931E"
         },
         {
-          "max": 100,
+          "min": 80,
           "colour": "C1272D"
         }
       ]
