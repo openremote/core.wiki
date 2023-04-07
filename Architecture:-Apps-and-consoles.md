@@ -258,38 +258,6 @@ Returns the requested data from the provider.
 }
 ```
 
-## TODO Location Provider (provider: `location`)
-Get current location using platform API (if this is not overridden by consoles then an undesirable permission message will likely be shown when falling back to the web browser/web view navigator API).
-
-### Enabled message request data (App -> Console)
-```
-NONE
-```
-
-### Enabled message response data (Console -> App)
-```
-NONE
-```
-
-### Get message (App -> Console)
-```
-{
-   action: "LOCATION_GET",
-   enableHighAccuracy: true|false (Use more accurate methods, such as satellite positioning)
-   maximumAge: 3000 (Accept a cached position whose age is no greater than the specified time in milliseconds)
-   timeout: 10000 (milliseconds to wait before giving up trying to get the location)
-}
-```
-
-### Located message (Console -> App)
-```
-{
-   action: "LOCATION_LOCATED",
-   success: true|false,
-   lat: latitude,
-   lng: longitude
-}
-```
 
 ## TODO Notification Provider (provider: "notification")
 Show a notification immediately using the platforms standard mechanism (without using Push API)
