@@ -318,10 +318,3 @@ Start the camera and scan a QR code.
    }
 }
 ```
-
-## TODO Modal Provider (provider: "modal")
-Show a modal dialog to the user immediately using the native platform mechanism.
-
-
-## TODO ErrorHandler Provider (provider: "errorhandling")
-Ability for console to decide how to handle errors (displaying splash screen or other custom UI)
