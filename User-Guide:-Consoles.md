@@ -15,7 +15,7 @@ OpenRemote includes consoles for iOS and Android. The current apps we are hostin
 You also can use the app for domains hosted by OpenRemote, e.g. the demo environment:
 
 ![](https://user-images.githubusercontent.com/11444149/231217369-fa5480c4-555d-400f-959a-29c704a3794c.png)
-_Use the OpenRemote app on the Appstore and Google Play Store to access the demo and try out rules with push notification. Note that you have to create the rules while logged in on desktop._
+_Use the OpenRemote app on the Appstore and Google Play Store to access the demo and try out rules with push notification. Passwords are identical to the Realm names. Note that you have to create the rules while logged in on desktop._
 
 Once you come to the login page, you are accessing the Manager UI or Insights dashboards and seeing the mobile version. Switching between domains, apps and realms can be done by long-pressing the app icon on your home screen.
 
