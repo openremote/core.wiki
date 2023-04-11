@@ -8,18 +8,16 @@ OpenRemote includes consoles for iOS and Android. The current apps we are hostin
  
 2. Before [deploying OpenRemote](https://github.com/openremote/openremote/wiki/User-Guide%3A-Custom-deployment), you have the possibility to define which apps are ignored for the consoles. Apps reside in [the ui/app folder](https://github.com/openremote/openremote/tree/master/ui/app). By adding an empty `.appignore` file (like in the 'swagger' and 'console_loader' folders), these apps get ignored.
 
-3. Once OpenRemote is deployed and you open the app the first time the app asks for 'App Domain', 'Select an app' and 'Enter the Realm'. If you are e.g. hosting an OpenRemote instance and Realm at https://yourhost.com/manager/?realm=yourrealm use the following: 'App Domain' is 'yourhost.com', App is 'manager' or 'insights' and 'Realm' is 'yourrealm'.
+3. Once OpenRemote is deployed and you open the app the first time the app asks for 'App Domain', 'Select an app' and 'Enter the Realm'. If you are e.g. hosting an OpenRemote instance and Realm at https://yourhost.com/manager/?realm=yourrealm use the following: 'App Domain' is 'yourhost.com', App is 'manager' or 'insights' and 'Realm' is 'yourrealm'. Switching between domains, apps and realms can be done by long-pressing the app icon on your home screen.
 
-# Try out the demo
+# Using the mobile apps on OpenRemote hosted environments
 
-You also can try out the app, using the demo environment:
+You also can use the app for domains hosted by OpenRemote, e.g. the demo environment:
 
 ![](https://user-images.githubusercontent.com/11444149/231214305-f26d1b59-f71b-4c69-b426-c62bd511b5ee.png)
 _Use the OpenRemote app on the Appstore and Google Play Store to access the demo and try out rules with push notification. Note that you have to create the rules while logged in on desktop._
 
-Once you come to the login page, you are accessing the Manager UI or Insights dashboards and seeing the mobile version.
-
-Switching between domains, apps and realms can be done by long-pressing the app icon on your home screen.
+Once you come to the login page, you are accessing the Manager UI or Insights dashboards and seeing the mobile version. Switching between domains, apps and realms can be done by long-pressing the app icon on your home screen.
 
 # Building your own mobile apps
 
