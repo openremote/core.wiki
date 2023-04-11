@@ -10,12 +10,14 @@ OpenRemote includes consoles for iOS and Android. The current apps we are hostin
 
 3. Once OpenRemote is deployed and you open the app the first time the app asks for 'App Domain', 'Select an app' and 'Enter the Realm'. If you are e.g. hosting an OpenRemote instance and Realm at https://yourhost.com/manager/?realm=yourrealm use the following: 'App Domain' is 'yourhost.com', App is 'manager' or 'insights' and 'Realm' is 'yourrealm'.
 
-You can try out the app, using the demo environment:
+# Try out the demo
 
-![](https://github.com/openremote/Documentation/blob/master/manuscript/figures/Mobile%20app%20for%20OpenRemote%20Demo.png)
-_Use the OpenRemote app on the Appstore and Google Play Store to access the demo and try out rules with geofences and push notification. Note that you have to create the rules while logged in on desktop._
+You also can try out the app, using the demo environment:
 
-Once you come to the login page, you are accessing the Manager UI and seeing the mobile version.
+![](https://user-images.githubusercontent.com/11444149/231214305-f26d1b59-f71b-4c69-b426-c62bd511b5ee.png)
+_Use the OpenRemote app on the Appstore and Google Play Store to access the demo and try out rules with push notification. Note that you have to create the rules while logged in on desktop._
+
+Once you come to the login page, you are accessing the Manager UI or Insights dashboards and seeing the mobile version.
 
 Switching between domains, projects and realms can be done by long-pressing the app icon on your home screen. Note that the default app in the Appstore and Google Play Store, direct to OpenRemote Managers we are hosting on the OpenRemote domain, for example demo.openremote.io.
 
