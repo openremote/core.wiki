@@ -60,11 +60,12 @@
 * [[Asset security|User Guide: Asset Security]]
 * [[Linking to Active Directory|Connecting-Keycloak-to-AD-with-LDAP-configuration]]
 
-### Edge Gateways and Devices
+### Gateways and Devices
 
 * [[OpenRemote as Edge Gateway|User-Guide:-Edge Gateway]]
 * [[Auto provisioning devices and users|User-Guide:-Auto Provisioning]]
 * [[Connect ESP32 or ESP8266 using MQTT|User-Guide:-Connect ESP32 or ESP8266 using MQTT]]
+* [[Partner Integrations|User-Guide:-Partner-integrations]]
 
 ## Tutorials
 * [[Weather data using HTTP Agent|Tutorial: Open Weather API using HTTP Agent]]
