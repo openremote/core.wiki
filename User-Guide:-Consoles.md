@@ -19,7 +19,7 @@ _Use the OpenRemote app on the Appstore and Google Play Store to access the demo
 
 Once you come to the login page, you are accessing the Manager UI or Insights dashboards and seeing the mobile version.
 
-Switching between domains, projects and realms can be done by long-pressing the app icon on your home screen. Note that the default app in the Appstore and Google Play Store, direct to OpenRemote Managers we are hosting on the OpenRemote domain, for example demo.openremote.io.
+Switching between domains, apps and realms can be done by long-pressing the app icon on your home screen.
 
 # Building your own mobile apps
 
