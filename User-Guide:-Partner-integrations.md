@@ -2,7 +2,8 @@ Below is a short list of companies who actively offer and maintain integrations 
 
 As we are 100% open source we invite other companies to develop an integration. To be listed we only expect maintenance of these integrations. You can always [contact us](https://openremote.io/contact/) to get going.
 
-# Teltonika Networks
+# Teltonika Networks 
+![Teltonika_Networks_Logo](https://user-images.githubusercontent.com/11444149/231127357-a78541e7-3266-41fa-8e02-02833be631f7.jpeg)
 
 [Teltonika Networks](https://teltonika-networks.com/?utm_source=iotplatform&utm_medium=referral&utm_content=openremote) offers a range of network products such as gateways, routers, modems and switches. With in-house R&D as well manufacturing facilities, it offers industrial grade solutions. Their solutions connect easily with OpenRemote, e.g. using the MQTT broker.
 
