@@ -36,6 +36,7 @@
 * [[Velbus|User-Guide:-Velbus-Agent-(TCP-or-Serial)]]
 * [[Websocket|User-Guide:-Websocket-Agent]]
 * [[Z-Wave|User Guide: Z Wave Agent]]
+* [[Partner Integrations|User-Guide:-Partner-integrations]]
 
 #### Disabled Protocols
 * [[Artnet DMX|User Guide: Artnet DMX Agent]]
