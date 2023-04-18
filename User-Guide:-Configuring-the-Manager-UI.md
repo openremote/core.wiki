@@ -265,8 +265,17 @@ This configures how the markers behave. They can either change their colour base
         }
       ]
     }
+  },
+  "LightAsset": {
+    "attributeName": "onOff",
+    "showLabel": false,
+    "showUnits": false,
+    "colours": {
+      "type": "boolean",
+      "true": "6ae8fc",
+      "false": "016170"
+    }
   }
-}
 
 ```
 **Rules - Controls:** 
