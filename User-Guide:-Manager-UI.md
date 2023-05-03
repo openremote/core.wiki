@@ -10,7 +10,7 @@ The `Map` page will show your map (see the [custom deployment](https://github.co
 
 As part of the [configuring the manager UI](https://github.com/openremote/openremote/wiki/User-Guide:-Configuring-the-Manager-UI) you can also configure assets to change their colour based on an attribute value (number, boolean, or string) and show a label with or without units. 
 
-If you want to add map layers, you can add GeoJSON based points, lines and shapes. You can directly add GeoJSON files in settings/appearance.
+If you want to add map layers, you can add GeoJSON based points, lines and shapes. You can directly add GeoJSON files in settings/appearance. For creating GeoJSON files, you can use e.g. https://geojson.io/.
 
 <kbd>![OpenRemote Map](https://user-images.githubusercontent.com/11444149/174818710-a9799894-d4fe-4828-9f5d-3763f8d48f06.png)</kbd>
 _Figure 1. The Map view, here with the Demo Smart City, showing the map with different assets across the city. The ship is also showing its direction_
@@ -208,7 +208,7 @@ _Figure 18. Auto provisioning of devices_
 
 ## Appearance
 
-You can restyle any realm in OpenRemote as well as adjust the map views and add map layers based on GeoJSON (go to settings/appearance). You can change the logo's, use different colours, change the title and default language, or set and change the menu items. More advanced settings like visible asset and agent types on the asset and rules page, can be configured directly in a JSON file. For the options available in the JSON file and an example, check out [Configuring the Manager UI](https://github.com/openremote/openremote/wiki/User-Guide%3A-Configuring-the-Manager-UI). For the maps you can set the centerpoint, zoom levels and boundaries.
+You can restyle any realm in OpenRemote as well as adjust the map views (go to settings/appearance). You can change the logo's, use different colours, change the title and default language, or set and change the menu items. For adding map layers you can add GeoJSON files (created e.g. with https://geojson.io/). More advanced settings like visible asset and agent types on the asset and rules page, can be configured directly in a JSON file. For the options available in the JSON file and an example, check out [Configuring the Manager UI](https://github.com/openremote/openremote/wiki/User-Guide%3A-Configuring-the-Manager-UI). For the maps you can set the centerpoint, zoom levels and boundaries.
 
 <kbd>![](https://user-images.githubusercontent.com/11444149/208919454-f3b2c100-04a4-4148-9779-f55f06c136c0.png)</kbd>
 _Figure 19. Appearance settings allow white labeling of your OpenRemote manager_
