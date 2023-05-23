@@ -13,7 +13,7 @@ As part of the [configuring the manager UI](https://github.com/openremote/openre
 If you want to add map layers, you can add GeoJSON based points, lines and shapes. You can directly add GeoJSON files in settings/appearance. For creating GeoJSON files, you can use e.g. https://geojson.io/.
 
 <kbd>![OpenRemote Map](https://github.com/openremote/openremote/assets/11444149/8e6557ce-3a15-47fa-bfd6-f721e760b9d9)</kbd>
-_Figure 1. The Map view, here with the Demo Smart City, showing the map with different assets across the city. The ship is also showing its direction_
+_Figure 1. The Map view, here with the Demo Smart City, showing the map with different assets across the city as well as an additional map layer showing primary and secondary highways (GeoJSON). The ship is also showing its direction_
 
 # Assets
 
