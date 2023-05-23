@@ -10,7 +10,7 @@ The `Map` page will show your map (see the [custom deployment](https://github.co
 
 As part of the [configuring the manager UI](https://github.com/openremote/openremote/wiki/User-Guide:-Configuring-the-Manager-UI) you can also configure assets to change their colour based on an attribute value (number, boolean, or string) and show a label with or without units. 
 
-If you want to add map layers, you can add GeoJSON based points, lines and shapes. You can directly add GeoJSON files in settings/appearance. For creating GeoJSON files, you can use e.g. https://geojson.io/.
+If you want to add map layers, you can add GeoJSON based points, lines and shapes. You can directly add GeoJSON files in settings/appearance. For creating GeoJSON files, you can use e.g. https://geojson.io/. For searching existing GeoJSON map layers, you can use https://overpass-turbo.eu/
 
 <kbd>![OpenRemote Map](https://github.com/openremote/openremote/assets/11444149/8e6557ce-3a15-47fa-bfd6-f721e760b9d9)</kbd>
 _Figure 1. The Map view, here with the Demo Smart City, showing the map with different assets across the city as well as an additional map layer showing primary and secondary highways (GeoJSON). The ship is also showing its direction_
