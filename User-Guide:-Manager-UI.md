@@ -137,7 +137,7 @@ As an admin user of the system who can access all realms, you have the option to
 The Insights page (see figure 11) allows you to create multiple dashboards within the manager UI. You can:
 * Define the dashboard behaviour for different screen sizes and optimise the design for a specific screen.
 * Share dashboards with other users as stand alone app, or keep your dashboard private. 
-* Share via the iOS or Android console and benefit push notifications (see figure 12).
+* Share via the [iOS or Android console](https://github.com/openremote/openremote/wiki/User-Guide:-Consoles) and benefit push notifications (see figure 12).
 * Use four types of widgets (or extend with your own): Chart, KPI, Gauge, and Map.
 
 <kbd>![](https://user-images.githubusercontent.com/11444149/218694951-2534b19c-73a4-496d-a82d-9df982f3862c.png)</kbd>
