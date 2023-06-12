@@ -1,5 +1,7 @@
 The OpenRemote Manager is responsive and can be used on mobile devices. We have an OpenRemote app in the Apple and Google stores which can be used as well. To make use of the services of mobile devices (e.g. location service and push notifications) you have to build your own app, using the project source code.
 
+![Creating dashboard apps OpenRemote](https://github.com/openremote/openremote/assets/11444149/bcd2dd9e-624f-425a-b5a9-74e76b3da068)
+
 # OpenRemote iOS and Android App
 
 OpenRemote includes consoles for iOS and Android. The current apps we are hosting on the [Appstore](https://apps.apple.com/nl/app/openremote-app/id1526315885?mt=8) and [Google Play Store](https://play.google.com/store/apps/details?id=io.openremote.app&pcampaignid=pcampaignidMKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1), can connect to your OpenRemote Manager instance. To use these apps for your own OpenRemote installation follow these three steps
