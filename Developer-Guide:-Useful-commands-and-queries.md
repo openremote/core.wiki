@@ -22,7 +22,7 @@ Replace `<PROJECT_NAME>` with value used when creating the container with `docke
 * Add POSTGIS extension: `docker exec or-postgresql-1 psql -U postgres -d openremote -c "CREATE EXTENSION IF NOT EXISTS postgis;"`
 * Add Timescale DB extension: `docker exec or-postgresql-1 psql -U postgres -d openremote -c "CREATE EXTENSION IF NOT EXISTS timescaledb;"`
 * Run timescale DB pre restore command: `docker exec or-postgresql-1 psql -U postgres -d openremote -c "SELECT timescaledb_pre_restore();"`
-* Restore the backup: `docker exec or-postgresql-1 pg_restore --verbose -U postgres -d openremote /tmp/db.bak`
+* Restore the backup: `docker exec or-postgresql-1 pg_restore -Fc --verbose -U postgres -d openremote /tmp/db.bak`
 * Run timescale DB restore command: `docker exec or-postgresql-1 psql -U postgres -d openremote -c "SELECT timescaledb_post_restore();"`
 * Start the stopped containers: `docker start or-keycloak-1 or-manager-1`
 
