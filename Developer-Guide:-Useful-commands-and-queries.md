@@ -11,6 +11,7 @@ Replace `<PROJECT_NAME>` with value used when creating the container with `docke
 `docker cp <PROJECT_NAME>_postgresql_1:/deployment/datapoints.csv ./`
 
 ## Backup/Restore OpenRemote DB
+
 * Create backup: `docker exec or-postgresql-1 pg_dump -Fc openremote -f /tmp/db.bak`
 * Copy to the docker host: `docker cp or-postgresql-1:/tmp/db.bak ~/`
 * SCP the backup off the source server onto the destination server
@@ -20,11 +21,12 @@ Replace `<PROJECT_NAME>` with value used when creating the container with `docke
 * Create new DB: `docker exec or-postgresql-1 createdb openremote`
 * Add POSTGIS extension: `docker exec or-postgresql-1 psql -U postgres -d openremote -c "CREATE EXTENSION IF NOT EXISTS postgis;"`
 * Add Timescale DB extension: `docker exec or-postgresql-1 psql -U postgres -d openremote -c "CREATE EXTENSION IF NOT EXISTS timescaledb;"`
+* Run timescale DB pre restore command: `docker exec or-postgresql-1 psql -U postgres -d openremote -c "SELECT timescaledb_pre_restore();"`
 * Restore the backup: `docker exec or-postgresql-1 pg_restore --verbose -U postgres -d openremote /tmp/db.bak`
 * Run timescale DB restore command: `docker exec or-postgresql-1 psql -U postgres -d openremote -c "SELECT timescaledb_post_restore();"`
 * Start the stopped containers: `docker start or-keycloak-1 or-manager-1`
 
-For more details related to TimescaleDB backup/restore see [here](https://docs.timescale.com/timescaledb/latest/how-to-guides/backup-and-restore/pg-dump-and-restore/).
+For more details related to TimescaleDB backup/restore see [here](https://docs.timescale.com/self-hosted/latest/backup-and-restore/pg-dump-and-restore/).
 
 ## Restart exited containers (without using `docker-compose up`)
 If the containers are exited then they can be restarted using the `docker` command, the startup order is important:
