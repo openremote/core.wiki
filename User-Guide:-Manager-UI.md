@@ -42,23 +42,36 @@ _Figure 4. The Asset view in 'Edit mode' while adding an attribute_
 
 ## Configure attributes
 
-While in `Edit asset` mode you can expand each attribute, which gives you the option to add configuration items or change existing ones. You can use configuration items for example to decide whether you want to store historical data and for how long, allow data to be used in rules, or whether a location should be displayed on the Map. The most used configuration items are:
+While in `Edit asset` mode you can expand each attribute, which gives you the option to add configuration items or change existing ones. You can use configuration items for to arrange access permission, process and store data points, allow data to be used in rules, or define whether and how to show data. The available configuration items are:
 
 | Configuration items | Description |
 | :--- | :--- |
+| `Access public read` | Users can read without authentication, e.g. use with public dashboard |
+| `Access public write` | Users can write without authentication |
 | `Access restricted read` | Restricted users can read if they have read attribute access to the asset |
 | `Access restricted write` | Restricted users can write if they have write attribute access to the asset |
+| `Agent link` | Define the Agent from which data is retrieved including data parsing, see [Agent Links](https://github.com/openremote/openremote/wiki/User-Guide%3A-Agent-Overview#agent-links) |
+| `Attribute links` | Filter values retrieved with an Agent link, see [example](https://github.com/openremote/openremote/wiki/Tutorial%3A-Open-Weather-API-using-HTTP-Agent#setting-multiple-attributes-with-one-agent-link) |
+| `Constraints` | value constraints applied to the value (size/length, regex, not empty, etc.) |
 | `Data points max age days` | Time period for data to be stored |
-| `Forecast` | Used in combination with 'Store data points' to forecast values, see [forecasting](https://github.com/openremote/openremote/wiki/User-Guide:-Forecasting) |
+| `Forecast` | Adds [forecasting data](https://github.com/openremote/openremote/wiki/User-Guide:-Forecasting) |
+| `Format` | for data parsing, see [format options](https://github.com/openremote/openremote/blob/201cc15451a2cd040a6ab9e699cbec5297821e80/model/src/main/java/org/openremote/model/value/ValueFormat.java#L37) |
+| `Has predicted data points` | adds the option to an attribute to add forecasted values |
 | `Label` | Adds a friendly name, replacing the default name |
+| `Momentary` | Button input to send the true/on/pressed/closed value when pressed; and false value when released |
+| `Multiline` | Indicates that any input should support multiline text entry |
 | `Read only` | Data can not be filled via UI, only by agents or rules |
+| `Rule event` | Events are stored in rule to allow evaluation of change history of an attribute  |
+| `Rule event expires` | Set lifetime of event triggers and facts |
 | `Rule state` | Adds attribute as option to select in rules, on lefthand side |
 | `Rule reset immediate` | Allows rule to retrigger immediately. Can be useful for event based data |
+| `Secret` | Marks the value as secret and indicates that clients should display this in a concealed manner |
 | `Show on dashboard` | Used in combination with 'location' will display asset on the Map view |
 | `Store data points` | Stores data points in the database, default for one month |
 | `Units` | Adds a unit to the attribute value, see [composition and options](https://github.com/openremote/openremote/wiki/User-Guide%3A-Assets%2C-Agents-and-Attributes#attribute-descriptor) |
+| `User connected` | Shows all restricted users which have access to this asset |
 
-See the wiki page [explaining all available configuration item options](https://github.com/openremote/openremote/wiki/User-Guide%3A-Assets%2C-Agents-and-Attributes#asset-model). Don't forget to save the asset after making changes.
+See the wiki page [explaining all available configuration item options for assets and attributes, and references](https://github.com/openremote/openremote/wiki/User-Guide%3A-Assets%2C-Agents-and-Attributes#asset-model). Don't forget to save the asset after making changes.
 
 ## Create an agent
 
