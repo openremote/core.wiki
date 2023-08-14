@@ -42,7 +42,7 @@ _Figure 4. The Asset view in 'Edit mode' while adding an attribute_
 
 ## Configure attributes
 
-While in `Edit asset` mode you can expand each attribute, which gives you the option to add configuration items or change existing ones. You can use configuration items for to arrange access permission, process and store data points, allow data to be used in rules, or define whether and how to show data. The available configuration items are:
+While in `Edit asset` mode you can expand each attribute, which gives you the option to add configuration items or change existing ones. You can use configuration items for to arrange access permission, parse and store data points, allow data to be used in rules, or define whether and how to show data. The available configuration items are:
 
 | Configuration items | Description |
 | :--- | :--- |
