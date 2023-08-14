@@ -6,10 +6,10 @@ Realms (also known as Tenants) in OpenRemote provide a layer of isolation with e
 ## Users
 There are two basic types of user within OpenRemote, all can be managed within the Manager UI or programmatically via custom setup code:
 
-### Regular users
+### Regular users ###
 These are users that login interactively by filling in their username and password on the login page, in OAuth 2.0 terminology this is the `authorizationCode` grant type.
 
-### Service users
+### Service users ###
 These are users that login programmatically using a client ID and secret and is designed for confidential clients to connect to the `Manager APIs` (i.e. `MQTT`, `Websockets` and/or `HTTP`) without user interaction, in OAuth 2.0 terminology this is the `client_credentials` grant type.
 
 ###Restricted user realm role
