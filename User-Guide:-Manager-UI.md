@@ -51,7 +51,7 @@ While in `Edit asset` mode you can expand each attribute, which gives you the op
 | `Access restricted read` | Restricted users can read if they have read attribute access to the asset |
 | `Access restricted write` | Restricted users can write if they have write attribute access to the asset |
 | `Agent link` | Define the Agent from which data is retrieved including data parsing, see [agent links](https://github.com/openremote/openremote/wiki/User-Guide%3A-Agent-Overview#agent-links) |
-| `Attribute links` | Filter values retrieved with an Agent link, see [example](https://github.com/openremote/openremote/wiki/Tutorial%3A-Open-Weather-API-using-HTTP-Agent#setting-multiple-attributes-with-one-agent-link) |
+| `Attribute links` | Filter and parse multiple values retrieved with an Agent link, see [example](https://github.com/openremote/openremote/wiki/Tutorial%3A-Open-Weather-API-using-HTTP-Agent#setting-multiple-attributes-with-one-agent-link) |
 | `Constraints` | Value constraints applied to the value (size/length, regex, not empty, etc.) |
 | `Data points max age days` | Time period for which data is stored |
 | `Forecast` | Adds [forecasting data](https://github.com/openremote/openremote/wiki/User-Guide:-Forecasting), to be used in combination with 'Has predicted data points' |
