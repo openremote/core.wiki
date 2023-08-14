@@ -10,17 +10,18 @@ There are two basic types of user within OpenRemote, all can be managed within t
 These are users that login interactively by filling in their username and password on the login page, in OAuth 2.0 terminology this is the `authorizationCode` grant type.
 
 ### Service users
-
-### Service users
 These are users that login programmatically using a client ID and secret and is designed for confidential clients to connect to the `Manager APIs` (i.e. `MQTT`, `Websockets` and/or `HTTP`) without user interaction, in OAuth 2.0 terminology this is the `client_credentials` grant type.
-
-###Restricted user realm role
-
-User set with realm role 'Restricted user' and linked to an asset will only have visibility to those assets and the attributes which have been set to 'restricted access read -or write' (with the role they are assigned).
-
-###Super admin realm role
-
-Within the system we have the concept of super users, these are users in the master realm with the `Super admin` realm role, they have the ability to create and manage realms and everything within any realm. Note that you should additionally give them all 'read/write' roles.
 
 ## Roles
 Roles (technically composite roles or role groups) can be defined by selecting the various 'read' and 'write' access rights for the various functions of the system. Each realm has it's own set of roles and a user can be assigned zero or more of these roles within their realm and they are composite as they combine together to form the overall authorization/permissions for a user. Roles used by OpenRemote are defined in [ClientRole](https://github.com/openremote/openremote/blob/master/model/src/main/java/org/openremote/model/security/ClientRole.java).
+
+## Realm roles
+There are two additional realm roles for users within OpenRemote.
+
+### Restricted user realm role
+
+User set with realm role 'Restricted user' and linked to an asset will only have visibility to those assets and the attributes which have been set to 'restricted access read -or write' (with the role they are assigned).
+
+### Super admin realm role
+
+Within the system we have the concept of super users, these are users in the master realm with the `Super admin` realm role, they have the ability to create and manage realms and everything within any realm. Note that you should additionally give them all 'read/write' roles.
