@@ -20,7 +20,7 @@ There are two additional realm roles for users within OpenRemote.
 
 ### Restricted user realm role
 
-User set with realm role 'Restricted user' and linked to an asset will only have visibility to those assets and the attributes which have been set to 'restricted access read -or write' (with the role they are assigned).
+User set with realm role 'Restricted user' and are linked to one or mores assets will only have visibility to those assets. Note that they will only see the attributes of that asset which have been set to 'restricted access read -or write'. Restricted users will also have the roles they are assigned to.
 
 ### Super admin realm role
 
