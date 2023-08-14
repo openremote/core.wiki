@@ -50,26 +50,26 @@ While in `Edit asset` mode you can expand each attribute, which gives you the op
 | `Access public write` | Users can write without authentication |
 | `Access restricted read` | Restricted users can read if they have read attribute access to the asset |
 | `Access restricted write` | Restricted users can write if they have write attribute access to the asset |
-| `Agent link` | Define the Agent from which data is retrieved including data parsing, see [Agent Links](https://github.com/openremote/openremote/wiki/User-Guide%3A-Agent-Overview#agent-links) |
+| `Agent link` | Define the Agent from which data is retrieved including data parsing, see [agent links](https://github.com/openremote/openremote/wiki/User-Guide%3A-Agent-Overview#agent-links) |
 | `Attribute links` | Filter values retrieved with an Agent link, see [example](https://github.com/openremote/openremote/wiki/Tutorial%3A-Open-Weather-API-using-HTTP-Agent#setting-multiple-attributes-with-one-agent-link) |
-| `Constraints` | value constraints applied to the value (size/length, regex, not empty, etc.) |
-| `Data points max age days` | Time period for data to be stored |
-| `Forecast` | Adds [forecasting data](https://github.com/openremote/openremote/wiki/User-Guide:-Forecasting) |
-| `Format` | for data parsing, see [format options](https://github.com/openremote/openremote/blob/201cc15451a2cd040a6ab9e699cbec5297821e80/model/src/main/java/org/openremote/model/value/ValueFormat.java#L37) |
-| `Has predicted data points` | adds the option to an attribute to add forecasted values |
-| `Label` | Adds a friendly name, replacing the default name |
+| `Constraints` | Value constraints applied to the value (size/length, regex, not empty, etc.) |
+| `Data points max age days` | Time period for which data is stored |
+| `Forecast` | Adds [forecasting data](https://github.com/openremote/openremote/wiki/User-Guide:-Forecasting), to be used in combination with 'Has predicted data points' |
+| `Format` | Used for data parsing, see [format for available options](https://github.com/openremote/openremote/blob/201cc15451a2cd040a6ab9e699cbec5297821e80/model/src/main/java/org/openremote/model/value/ValueFormat.java#L37) |
+| `Has predicted data points` | Enable the option to add forecasted values |
+| `Label` | Add a friendly name, replacing the default name |
 | `Momentary` | Button input to send the true/on/pressed/closed value when pressed; and false value when released |
 | `Multiline` | Indicates that any input should support multiline text entry |
 | `Read only` | Data can not be filled via UI, only by agents or rules |
 | `Rule event` | Events are stored in rule to allow evaluation of change history of an attribute  |
 | `Rule event expires` | Set lifetime of event triggers and facts |
-| `Rule state` | Adds attribute as option to select in rules, on lefthand side |
-| `Rule reset immediate` | Allows rule to retrigger immediately. Can be useful for event based data |
-| `Secret` | Marks the value as secret and indicates that clients should display this in a concealed manner |
+| `Rule state` | Add this attribute as option to select in rules, on lefthand side |
+| `Rule reset immediate` | Allows rule to re-trigger immediately. Can be useful for event based data |
+| `Secret` | Marks the value as secret indicating clients to display this in a concealed manner |
 | `Show on dashboard` | Used in combination with 'location' will display asset on the Map view |
 | `Store data points` | Stores data points in the database, default for one month |
 | `Units` | Adds a unit to the attribute value, see [composition and options](https://github.com/openremote/openremote/wiki/User-Guide%3A-Assets%2C-Agents-and-Attributes#attribute-descriptor) |
-| `User connected` | Shows all restricted users which have access to this asset |
+| `User connected` | Shows all restricted users which have access to this asset, [see](https://github.com/openremote/openremote/wiki/User-Guide:-Realms,-users-and-roles#restricted-user-realm-role) |
 
 See the wiki page [explaining all available configuration item options for assets and attributes, and references](https://github.com/openremote/openremote/wiki/User-Guide%3A-Assets%2C-Agents-and-Attributes#asset-model). Don't forget to save the asset after making changes.
 
