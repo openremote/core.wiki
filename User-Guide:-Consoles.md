@@ -28,4 +28,4 @@ As part of building your own app, using our library of web components, you can u
 # See Also
 - [Working on the mobile consoles](Developer-Guide%3A-Working-on-the-mobile-consoles)
 - [Architecture: Apps and consoles](Architecture%3A-Apps-and-consoles)
-- [Configure the mobile app behaviour](Tutorial:-Configure-the-mobile-app)
+- [Configure the mobile app behaviour](Tutorial%3A-Configure-the-mobile-app)
