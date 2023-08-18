@@ -8,7 +8,7 @@ OpenRemote includes consoles for iOS and Android. The current apps we are hostin
 
 1. By default you can view two types of apps for your OpenRemote instance, the 'manager' app and the 'insights' app. The 'manager' app will display all Manager pages, except the 'rules'. The 'insights' page will only show the dashboards created on the Insights page. Basically it allows you to create a simple standalone dashboard app for your users.
  
-2. Before [deploying OpenRemote](https://github.com/openremote/openremote/wiki/User-Guide%3A-Custom-deployment), you have the possibility to define which apps are ignored for the consoles. Apps reside in [the ui/app folder](https://github.com/openremote/openremote/tree/master/ui/app). By adding an empty `.appignore` file (like in the 'swagger' and 'console_loader' folders), these apps get ignored. For more options to [configure the mobile app behaviour, see the tutorial](https://github.com/openremote/openremote/wiki/Tutorial:-Configure-the-mobile-app).
+2. Before [deploying OpenRemote](https://github.com/openremote/openremote/wiki/User-Guide%3A-Custom-deployment), you have the possibility to define which apps are ignored for the consoles. Apps reside in [the ui/app folder](https://github.com/openremote/openremote/tree/master/ui/app). By adding an empty `.appignore` file (like in the 'swagger' and 'console_loader' folders), these apps get ignored.
 
 3. Once OpenRemote is deployed and you open the app the first time the app asks for 'App Domain', 'Select an app' and 'Enter the Realm'. If you are e.g. hosting an OpenRemote instance and Realm at https://yourhost.com/manager/?realm=yourrealm use the following: 'App Domain' is 'yourhost.com', App is 'manager' or 'insights' and 'Realm' is 'yourrealm'. Switching between domains, apps and realms can be done by long-pressing the app icon on your home screen.
 
@@ -28,4 +28,4 @@ As part of building your own app, using our library of web components, you can u
 # See Also
 - [Working on the mobile consoles](Developer-Guide%3A-Working-on-the-mobile-consoles)
 - [Architecture: Apps and consoles](Architecture%3A-Apps-and-consoles)
-***
+- [Configure the mobile app behaviour](Tutorial:-Configure-the-mobile-app)
