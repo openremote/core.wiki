@@ -75,6 +75,7 @@
 * [[Connect Your MQTT Client|Tutorial: Connect your MQTT client]]
 * [[ChirpStack LoRaWAN Integration|Tutorial: Receive LoRaWAN sensor data from ChirpStack]]
 * [[Celcius to Fahrenheit with Flow|Tutorial: Change Celcius to Fahrenheit with Flow]]
+* [[Configure mobile app behaviour|Tutorial: Configure the mobile app]]
 * [[Simulating data in attribute|Tutorial: Simulating data with a simulator Agent]]
 * [[Create an Energy Management System|Tutorial: Create your Energy Management System]]
 
