@@ -11,7 +11,12 @@ If you are hosting an OpenRemote instance at https://yourhost.com use the follow
 ## Configure apps which can be selected
 
 T.B.D.
+- appignore
+- if only one app, skip step
 
-## Configure for which realms the app can be used and how they get displayed (list -or- input)
+## Configure for which realms the app can be used
 
 T.B.D.
+- shortlist available realms
+- show as dropdown list or input field
+- if only one realm, skip step
