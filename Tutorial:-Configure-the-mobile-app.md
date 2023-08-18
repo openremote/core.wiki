@@ -8,15 +8,20 @@ Mobile apps can be found in the
 The first time opening the app you will be asked three things: 'App Domain', 'Select an app' and 'Enter the Realm'. 
 If you are hosting an OpenRemote instance at https://yourhost.com use the following: 'App Domain' is 'yourhost.com'.
 
-## Configure apps which can be selected
+# Configure apps which can be selected
 
 T.B.D.
 - appignore
 - if only one app, skip step
 
-## Configure for which realms the app can be used
+# Configure for which realms the app can be used
 
 T.B.D.
 - shortlist available realms
 - show as dropdown list or input field
 - if only one realm, skip step
+
+# See Also
+- [Consoles](User-Guide%3A-Consoles)
+- [Working on the mobile consoles](Developer-Guide%3A-Working-on-the-mobile-consoles)
+- [Architecture: Apps and consoles](Architecture%3A-Apps-and-consoles)
