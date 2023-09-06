@@ -34,7 +34,7 @@ It is also possible to emulate the request response nature of the HTTP API in or
 For more details on the structure of messages please refer to the `javadoc` of each object type for detailed information.
 
 ## MQTT API (MQTT Broker)
-Another publish subscribe API, authentication requires a service user username and secret and is done using standard `MQTT` username and password mechanism, to connect to the broker:
+Another publish subscribe API, authentication requires a **'Service user'** username and secret and is done using standard `MQTT` username and password mechanism, to connect to the broker:
 
 * Host: Host of the manager (e.g. `demo.openremote.io`)
 * Port: 8883 (if running with SSL i.e. the standard stack with reverse SSL proxy) 1883 (if running without SSL proxy)
@@ -43,8 +43,9 @@ Another publish subscribe API, authentication requires a service user username a
 * Password: `{secret}`
 * ClientId: anything you like (but don't use the same ClientId more than once)
 
-#### Note
-It's important that the `clientId` in the following topics matches the one in the MQTT credentials.
+#### Notes
+* To create a username and secret be aware that you need to create a 'Service user' (not a regular user). 
+* It's important that the `clientId` in the following topics matches the one in the MQTT credentials.
 
 ### Subscriptions
 #### [AssetEvents](https://github.com/openremote/openremote/blob/master/model/src/main/java/org/openremote/model/asset/AssetEvent.java)
