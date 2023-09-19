@@ -5,7 +5,7 @@ OpenRemote can be used as an Energy Management System (EMS) for your own microgr
 In this electricity example, we will connect a series of electricity producers: solar panels and a wind turbine, an electricity consumer: an energy meter, a static battery, and a charger with an electric vehicle. We are adding the forecasting services for both production and consumption and connecting the agile supplier tariffs. Finally, the optimisation service will control the setpoint power of the battery, as well as the vehicle and calculate your savings. 
 
 <kbd>![Overview EMS](https://github.com/openremote/Documentation/blob/master/manuscript/figures/EMS%20overview.jpg)</kbd>
-_Figure 1. Overview of Energy Management System and all elements._
+_Figure 1. Overview of Energy Management System and all the elements._
 
 ## Set up OpenRemote and customisation
 
@@ -90,7 +90,7 @@ To connect electricity consuming devices. You can connect several energy meters 
 
 #### Forecast service
 
-For the electricity consuming devices you also need the forecasted power. You can enable this by adding the configuration item 'Forecast'. This service will take an exponential weighted moving average, based on your preferences. See [Time series forecasting](https://github.com/openremote/openremote/wiki/User-Guide:-Forecasting).
+For the electricity consuming devices you also need the forecasted power. You can enable this by adding the configuration item 'Forecast'. This service will take an exponential weighted moving average, based on your preferences. See [Time series forecasting](https://github.com/openremote/openremote/wiki/User-Guide:-Forecasting) for configuration.
 
 ## Electricity Battery
 
