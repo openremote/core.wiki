@@ -14,10 +14,12 @@ Apps can be hidden from the consoles using one of the following methods:
 - Either placing an empty `.appignore` file in the folder of the platform- or custom app.<br />
 For example: `/ui/app/custom/.appignore`
 
-- Or, customizing the `console_config.json` file, by changing the `allowedApps` field to the correct list (`String[]`) of apps.<br />
+- Or, customizing the `console_config.json` file, which is located in the `/deployment/manager/app` folder.<br />
+The `allowedApps` field allows you to customize the list of apps that is visible in consoles. <br />
 For example: `{ allowedApps: ['manager', 'custom'] }`
 
-If only one App is present, it will automatically skip the 'app selection'-menu.<br />
+Both of these options only impact the consoles, the URLs are still available on the web.<br />
+If during use only one App is present, the consoles will automatically skip the 'app selection'-menu, and go straight to the app.<br />
 <br />
 
 # Configure for which realms the app can be used
