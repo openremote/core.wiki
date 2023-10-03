@@ -11,7 +11,9 @@ The first time opening the app you will be asked three things: 'App Domain', 'Se
 # Configure apps which can be selected
 
 Apps can be hidden from the consoles using one of the following methods:
-- Either placing an empty `.appignore` file in the folder of the platform- or custom app. For example: `/ui/app/custom/.appignore`<br />
+- Either placing an empty `.appignore` file in the folder of the platform- or custom app.<br />
+For example: `/ui/app/custom/.appignore`
+
 - Or, customizing the `console_config.json` file, by changing the `allowedApps` field to the correct list (`String[]`) of apps.<br />
 For example: `{ allowedApps: ['manager', 'custom'] }`
 
