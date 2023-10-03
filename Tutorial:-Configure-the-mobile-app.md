@@ -5,13 +5,18 @@ Here we will explain how to configure your apps to be used in the OpenRemote mob
 Mobile apps can be found in the 
 [Apple Appstore](https://apps.apple.com/nl/app/openremote-app/id1526315885?mt=8) and [Google Playstore](https://play.google.com/store/apps/details?id=io.openremote.app&pcampaignid=pcampaignidMKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1)
 
-The first time opening the app you will be asked three things: 'App Domain', 'Select an app' and 'Enter the Realm'. Switching between domains, apps and realms can be done by long-pressing the app icon on your home screen. If you are hosting an OpenRemote instance at https://yourhost.com use the following: 'App Domain' is 'yourhost.com'.
+The first time opening the app you will be asked three things: 'App Domain', 'Select an app' and 'Enter the Realm'. Switching between domains, apps and realms can be done by long-pressing the app icon on your home screen. If you are hosting an OpenRemote instance at https://yourhost.com use the following: 'App Domain' is 'yourhost.com'.<br />
+<br />
 
 # Configure apps which can be selected
 
-T.B.D.
-- appignore
-- if only one app, skip step
+Apps can be hidden from the consoles using one of the following methods:
+- Either placing an empty `.appignore` file in the folder of the platform- or custom app. For example: `/ui/app/custom/.appignore`<br />
+- Or, customizing the `console_config.json` file, by changing the `allowedApps` field to the correct list (`String[]`) of apps.<br />
+For example: `{ allowedApps: ['manager', 'custom'] }`
+
+If only one App is present, it will automatically skip the 'app selection'-menu.<br />
+<br />
 
 # Configure for which realms the app can be used
 
