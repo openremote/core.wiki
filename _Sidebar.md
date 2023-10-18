@@ -48,7 +48,7 @@
 * [[Manager APIs, MQTT, WS, HTTP|User Guide: Manager APIs]]
 
 
-### Rules and forecasting
+### Rules & forecasting
 
 * [[Create Rules|User-Guide:-Create Rules]]
 * [[When-Then Rules|User-Guide:-Use WHEN-THEN Rules]]
@@ -62,7 +62,7 @@
 * [[Asset security|User Guide: Asset Security]]
 * [[Linking to Active Directory|Connecting-Keycloak-to-AD-with-LDAP-configuration]]
 
-### Gateways and Devices
+### Gateways & Devices
 
 * [[OpenRemote as Edge Gateway|User-Guide:-Edge Gateway]]
 * [[Auto provisioning devices and users|User-Guide:-Auto Provisioning]]
