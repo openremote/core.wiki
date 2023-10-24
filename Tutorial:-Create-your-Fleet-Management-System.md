@@ -53,6 +53,8 @@ _If the MQTT button is not visible, then it means that your device does not supp
 
 _If the `Codec JSON` button is not visible, then it means that your device does not support the JSON data protocol. Ensure that your device supports it and/or upgrade to the most recent firmware version available for your device._
 
+ADD TRIP SETTINGS
+
 * Modify any other parameters of the device needed
 
 * Save the configuration to the device and ensure that OpenRemote is receiving the data as required. 
@@ -78,6 +80,16 @@ Hence, we have written a custom Python program that is able to retrieve the para
 To be able to retrieve and use the data sent by each Teltonika device, a special Teltonika MQTT Handler has been implemented within OpenRemote. It is adjusted to understand the JSON payload sent by the device. It analyzes the data and inserts each parameter (attribute) sent, into the appropriate CarAsset. 
 
 ***
+
+# Trip, and by extension State, Management
+
+To maintain the character of agility and flexibility of the OpenRemote platform, while implementing the [Trip](https://wiki.teltonika-gps.com/view/Template:FMB_Trip/Odometer_settings) functionality, we created a new Attribute Type. This Attribute Type, called Asset State Duration simply stores two timestamps, the timestamp of when a state was engaged, and the timestamp of when a state was stopped. You can replace the word "state" with the word "trip" here. Using that Attribute Type, we can update a specific attribute (For example a Trips attribute) after a trip is over. The just-saved trip's start and end dates are then stored within the attribute's history. 
+
+To then retrieve the trips, because of the architecture described above, we can request the data-points of the Trips attribute for any time period. To then conduct further analysis on the Trips, we can iterate over every trip, using its start and end timestamps as the times to request further datapoints of other attributes. 
+
+For example, to get the maximum speed for every trip over the past 3 months, we would simply need to request the datapoints of the Trips attribute for the past 3 months, and then for each datapoint retrieved, request each datapoint between the two timestamps. By then iterating through those speeds, we can find the maximum speed of the previous 3 months. 
+
+This also allows for a more flexible analysis of any state; We could also repeat the same exact procedure for the overspeed parameter, for the geofencing parameter, and in general any parameter that represents a state, simply by changing the parameter ID and expected value that represents the state we would like to capture. 
 
 # Using Fleet Management with Rules
 
