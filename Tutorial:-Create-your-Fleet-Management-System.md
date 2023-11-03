@@ -1,4 +1,11 @@
 **DRAFT**
+**TODO:**
+
+* Would be cool if we could include a boilerplate configuration for all devices, and then people can load the config and then just upload their cert and host info.
+* Go through every single parameter changed to explain what it is and why it is selected as such.
+* Explain UI components TBD
+* Add more screenshots / sketches / illustrations
+
 
 # Introduction
 
@@ -39,10 +46,10 @@ Download the most recent Teltonika Configurator that is recommended for your dev
     * Set the TLS Encryption to TLS/DTLS.
   * In the new MQTT Settings category, insert:
     * Leave Device ID empty;
-    * The data topic should look like `{realm Name}/{random client ID}/teltonika/%imei%`
+    * The data topic should look like `{realm Name}/{random client ID}/teltonika/%imei%/data`
     * The commands topic should look like `{realm Name}/{random client ID}/teltonika/%imei%/commands`   
-
-_If the MQTT button is not visible, then it means that your device does not support the MQTT transfer protocol. Ensure that your device supports it and/or upgrade to the most recent firmware version available for your device._
+![Teltonika GPRS Configuration page](https://i.imgur.com/9WwnWEw.png)
+_If the MQTT button is not visible, then it means that your device does not support the MQTT transfer protocol. Ensure that your device supports it, and if it does, and/or upgrade to the most recent firmware version available for your device._
 
 * In the Security tab:
   * If required, enter your PIN number for the sim card.
@@ -53,7 +60,9 @@ _If the MQTT button is not visible, then it means that your device does not supp
 
 _If the `Codec JSON` button is not visible, then it means that your device does not support the JSON data protocol. Ensure that your device supports it and/or upgrade to the most recent firmware version available for your device._
 
-ADD TRIP SETTINGS
+* In the Trip / Odometer page:
+  * Scenario Settings: High priority
+  * Eventual settings: Disable
 
 * Modify any other parameters of the device needed
 
