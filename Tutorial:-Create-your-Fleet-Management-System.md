@@ -14,7 +14,7 @@ Using Teltonika's GPS Trackers, OpenRemote offers full fleet tracking and manage
 
 ## Requirements
 
-
+* A publically accessible OpenRemote installation with SSL enabled.
 * Any number of Teltonika GPS Devices, with:
   * The ability to use a TLS certificate;
   * The ability to transmit MQTT messages;
@@ -70,7 +70,17 @@ _If the `Codec JSON` button is not visible, then it means that your device does 
 
 * Install the device to your vehicle (Boat, plane, car, farming equipment, etc.)
 
-# Fleet assets and handlers
+# Fleet Assets
+
+As the base of any fleet management system, there exists an Asset, the logical representation of an IoT device, that consists of multiple attributes. Attributes are values that describe the Asset. For example, a humidity sensor is an Asset, and the humidity measurement is one of its Attributes. It could also contain voltages of a battery that is being used or from any kind of power source. 
+
+To designate an element within a Fleet Management system, we created a new type of Asset called "CarAsset". That Asset contains special attributes for identifying specific attributes of a vehicle. Using the hierarchical model of Asset Types, we are able to create various groups and relationships between Asset Types. This is especially useful for identifying the different types of vehicles, trackers, or devices within a fleet management system.
+
+You are allowed to implement your own Asset Types based on the CarAsset asset type to leverage the features related to fleet management.
+
+# Fleet Management Handlers
+
+To provide a platform on top of which fleet management features are integrated, we also created an MQTT handler specifically for Teltonika Telematics devices. The purpose of this handler is that it handles all of the MQTT messages that are sent to OpenRemote by Teltonika devices. This handler is able to read the messages and create a CarAsset for each device with all of the parameters that were sent from the device in a human-readable format. The values are also read as the correct Attribute type, meaning that you can use them to perform various calculations, for example performing checks again other values of the same type. 
 
 ## Car Asset
 
@@ -92,7 +102,7 @@ To be able to retrieve and use the data sent by each Teltonika device, a special
 
 # Trip, and by extension State, Management
 
-To maintain the character of agility and flexibility of the OpenRemote platform, while implementing the [Trip](https://wiki.teltonika-gps.com/view/Template:FMB_Trip/Odometer_settings) functionality, we created a new Attribute Type. This Attribute Type, called Asset State Duration simply stores two timestamps, the timestamp of when a state was engaged, and the timestamp of when a state was stopped. You can replace the word "state" with the word "trip" here. Using that Attribute Type, we can update a specific attribute (For example a Trips attribute) after a trip is over. The just-saved trip's start and end dates are then stored within the attribute's history. 
+To maintain the character of agility and flexibility of the OpenRemote platform, while implementing the [Trip](https://wiki.teltonika-gps.com/view/Template:FMB_Trip/Odometer_settings) functionality, we created a new Attribute Type. This Attribute Type, called Asset State Duration, simply stores two timestamps, the timestamp of when a state was engaged, and the timestamp of when a state was stopped. You can replace the word "state" with the word "trip" here. Using that Attribute Type, we can update a specific attribute (For example a Trips attribute) after a trip is over. The just-saved trip's start and end dates are then stored within the attribute's history. 
 
 To then retrieve the trips, because of the architecture described above, we can request the data-points of the Trips attribute for any time period. To then conduct further analysis on the Trips, we can iterate over every trip, using its start and end timestamps as the times to request further datapoints of other attributes. 
 
