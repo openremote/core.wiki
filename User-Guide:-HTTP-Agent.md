@@ -29,6 +29,8 @@ The following describes the supported agent configuration attributes:
 ## Agent link
 For attributes linked to this agent, the following describes the supported agent link fields which are in addition to the standard [Agent Link](./User-Guide:-Agent-Overview#agent-links) fields:
 
+> For clarification; to inject a body into an HTTP request, you can use the `write value` field.
+
 | Field | Description | Value type | Required |
 | ------------- | ------------- | ------------- | ------------- |
 | `type` | Agent type | Text (Must be `HTTPAgentLink`) | Y |
