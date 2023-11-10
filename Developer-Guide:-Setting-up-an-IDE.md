@@ -2,9 +2,12 @@ This guide helps you set up an environment with an IDE when you are done [[Prepa
 
 This is not necessary if you prefer [[Working on the UI|Developer Guide: UI apps and components]] only, any file manager and text editor will suffice.
 
-## Run required services
+## Download custom-project
+1. Using Git, clone the [custom-project](https://github.com/openremote/custom-project) repo
+2. `cd` into the custom-project folder, and add the [openremote](https://github.com/openremote/openremote) submodule, using the `git submodule init` and `git submodule update` commands
 
-Make sure testing services are running as described in [[Creating a custom project|Developer Guide: Creating a custom project]]:
+## Run Docker container
+If you have successfully downloaded your custom-project, you can build the Docker container by running one of the following commands from your custom-project folder:
 
 ### Without SSL and proxy
 ```
