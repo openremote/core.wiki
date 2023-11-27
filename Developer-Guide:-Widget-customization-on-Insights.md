@@ -1,4 +1,4 @@
-# Widgets in the Manager
+# Manager UI
 The Insights page allows you to create multiple dashboards within the Manager UI.<br />
 Using widgets you are able to customize what data to visualize, and how it should appear on the dashboard.<br />
 Currently we have several built-in widgets available:<br />
