@@ -38,8 +38,9 @@ Create a new TypeScript file, and define a `WidgetManifest` to set up your widge
 It includes options like its display name, minimum width of columns, and a reference to the HTML content.<br />
 You can write the HTML/CSS code in the same file, or reference it from somewhere else. See the example below.<br />
 <br />
-Before continuing, you should register the widget by add a link to the manifest in the `registerWidgetTypes()` function in the `index.ts` file.<br />
-This will add your widget to the 'widget browser', and handle all functions automatically.
+Before continuing, you are required register the widget.<br />
+This can be done by adding a link to the manifest in the `registerWidgetTypes()` function in the `index.ts` file.<br />
+It will add your widget to the 'widget browser', and handle all functions automatically.
 ```typescript
 export function registerWidgetTypes() {
     widgetTypes.set("linechart", ChartWidget.getManifest());
@@ -51,14 +52,13 @@ export function registerWidgetTypes() {
 
 From there, you can add your custom class to the `/widgets` folder and build your HTMLElements.<br />
 It is **required** to inherit from `or-widget`, *(or an extended class of it such as or-asset-widget)*<br />
-and your custom config should extend on `WidgetConfig`<br />
+and your custom config is **required** to extend on `WidgetConfig`<br />
 <br />
 
 
 ### Example of a custom Widget
 
-Here is a code example of how to create custom widgets.<br />
-Feel free to copy, put it in seperate files, and adjust it to your needs.<br />
+Here is a code example of how to create custom widgets. Feel free to copy, and adjust it to your needs.<br />
 Looking into our existing widgets also helps understanding the codebase.
 
 ```typescript
