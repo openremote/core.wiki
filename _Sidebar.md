@@ -90,6 +90,7 @@
 * [[Docker compose profiles|Developer Guide: Docker compose profiles]]
 * [[Creating a custom project|Developer Guide: Creating a custom project]]
 * [[Maintaining an installation|Developer Guide: Maintaining an installation]]
+* [[Adding Widgets on Insights|Developer Guide: Widget customization on Insights]]
 * [[Working on the mobile consoles|Developer Guide: Working on the mobile consoles]]
 * [[Connecting Protocol adaptors with Agents|Developer Guide: Connecting Protocol adaptors with Agents]]
 * [[Edge device firmware updating|Developer Guide: Firmware updating with Hawkbit]]
