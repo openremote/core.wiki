@@ -20,11 +20,26 @@ Feel free to develop new widgets yourself; there is functionality to create them
 
 The widget architecture is structured to support the additions of custom widgets, whereof a short tutorial is shown below.<br />
 To know more about the dashboard builder and it's terminology, check the README of the `or-dashboard-builder` component.<br />
+<br />
+All widget code is located under `/ui/components/or-dashboard-builder/widgets/`.<br />
+<br />
+
+> **Working in a OpenRemote custom project?**<br />
+> Currently, it is quite tricky to build custom widgets in a custom project.<br />
+> Since all widget code is located in the `or-dashboard-builder` component, you need to apply inheritance to make it work.<br />
+> So, create a custom web component such as `CustomDashboardBuilder` and extend on `OrDashboardBuilder`.<br />
+> From there you can override the `registerWidgetTypes()` method, and define links to your (or existing) widgets.<br />
+<br />
 
 ## Creating your own Widget
 
-Add your widget manifest to the `registerWidgetTypes()` function in `index.ts`.<br />
-This will register the widget, and handle all functions automatically.
+All widget code is located under `/ui/components/or-dashboard-builder/widgets/`.<br />
+Create a new TypeScript file, and define a `WidgetManifest` to set up your widget.<br />
+It includes options like its display name, minimum width of columns, and a reference to the HTML content.<br />
+You can write the HTML/CSS code in the same file, or reference it from somewhere else. See the example below.<br />
+<br />
+Before continuing, you should register the widget by add a link to the manifest in the `registerWidgetTypes()` function in the `index.ts` file.<br />
+This will add your widget to the 'widget browser', and handle all functions automatically.
 ```typescript
 export function registerWidgetTypes() {
     widgetTypes.set("linechart", ChartWidget.getManifest());
