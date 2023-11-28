@@ -26,8 +26,8 @@ All widget code is located under `/ui/components/or-dashboard-builder/widgets/`.
 
 > **Working in a OpenRemote custom project?**<br />
 > Unfortunately this is very tricky, since all widget code is located in the `or-dashboard-builder` component,<br />
-> but not linked to a class at all. You need to apply inheritance to make it work for custom projects.<br />
-> take a look at the codebase and check the `registerWidgetTypes()` method, and the references to the `widgetTypes` object.<br />
+> but not linked to a class at all. You might need to apply inheritance to make it work for custom projects.<br />
+> Take a look at the codebase and check the `registerWidgetTypes()` method, and references to the `widgetTypes` object.<br />
 > We want to improve this in the future.<br />
 <br />
 
