@@ -1,12 +1,5 @@
-**DRAFT**
-**TODO:**
+# Contents
 
-* Would be cool if we could include a boilerplate configuration for all devices, and then people can load the config and then just upload their cert and host info.
-* Go through every single parameter changed to explain what it is and why it is selected as such.
-* Explain UI components TBD
-* Add more screenshots / sketches / illustrations
-* Eventually update for native ActiveMQ Artemis MQTT Broker SSL 
-* Custom Asset Type creation for use with rules?
 <!-- TOC -->
 * [1. Introduction](#1-introduction)
 * [2. Requirements](#2-requirements)
@@ -33,15 +26,15 @@
 # 1. Introduction
 
 Using Teltonika's GPS Trackers, OpenRemote offers full fleet tracking and management functionalities. Using the 
-incredibly flexible backbone of the OpenRemote platform, the Fleet Management implementation offers state-of-the-art 
-flexibility while closely integrating with Teltonika GPS trackers.
+flexible backbone of the OpenRemote platform, the Fleet Management implementation offers flexibility while closely integrating with Teltonika GPS trackers.
 
 As a general idea behind this implementation, we wanted to give the flexibility of Teltonika Telematics devices,
-and their configuration, the attention they deserve. To explain, we attempted to have a configuration-centric
+and their configuration, the attention they deserve. To explain, we have a configuration-centric
 implementation, that understands the data from the payload, and acts as a simple parser, analyzer, and display 
 of the data retrieved. In a way, whilst OpenRemote still is a fully-featured all-in-one solution, that provides 
 an intuitive user interface, and multiple ways to parse or act upon that data, we still give the user the maximum 
-possible flexibility in their actions and configurations of the device, thus preventing vendor-locking. 
+possible flexibility in their actions and configurations of the device. 
+
 In fact, OpenRemote's seamless import/export functions are ideal for avoiding vendor-locking, and storing the payloads
 of the device themselves allows for maximum independence from a platform. Combine that with a powerful MQTT and HTTP REST API,
 open-source code for every part of the process, and the ease of addition of components to power more functionality,
@@ -196,7 +189,14 @@ For a refrigerated shipping company, it is important to be aware of any undesire
 
 By implementing the CarAsset, we are able to add the required parameter IDs as attributes, for example Zone 1 Temperature. When configured in the rules, we can set the parameter to be set between -7 and -1 degrees. If the temperature is outside this threshold, management is notified, at which point the driver is able to be notified to diagnose the issue.
 
+**TODO:**
 
+* Would be cool if we could include a boilerplate configuration for all devices, and then people can load the config and then just upload their cert and host info.
+* Go through every single parameter changed to explain what it is and why it is selected as such.
+* Explain UI components TBD
+* Add more screenshots / sketches / illustrations
+* Eventually update for native ActiveMQ Artemis MQTT Broker SSL 
+* Custom Asset Type creation for use with rules?
 
 **DISCLAIMER: OPENREMOTE SHALL UNDER NO CIRCUMSTANCE BE LIABLE FOR ANY DAMAGES ARISING OUT OF ILLEGALLY USING UNOFFICIAL, NOT VENDOR AGREED OR APPROVED, API'S**
 
