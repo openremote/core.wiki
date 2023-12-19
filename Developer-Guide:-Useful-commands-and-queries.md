@@ -149,34 +149,26 @@ copy (select ad.timestamp, a.name, ad.attribute_name, value from asset_datapoint
 `delete from asset_datapoint where timestamp < extract('epoch' from (current_timestamp - interval '5 days'))::bigint*1000;`
 
 ### Importing asset data points
-To import data points stored in multiple exports (with potential duplicates) then first create a temp table without any key constraints:
+To import data points stored in multiple exports (with potential duplicates) then first create a temp table:
 ```
-create table DATATEMP (
-  TIMESTAMP      timestamp    not null,
-  ENTITY_ID      varchar(36)  not null,
-  ATTRIBUTE_NAME varchar(255) not null,
-  VALUE          jsonb        not null
-)
+CREATE TEMP TABLE tmp_table AS SELECT * FROM asset_datapoint WITH NO DATA;
 ```
 
 Import the CSV files into this temp table:
-`COPY DATATEMP FROM '/var/lib/postgresql/datapoints.csv' DELIMITER ',' CSV;`
+`COPY tmp_table FROM '/var/lib/postgresql/datapoints.csv' DELIMITER ',' CSV;`
 
 Remove values for assets that don't exist in the running system:
 ```
 DELETE FROM DATATEMP D WHERE NOT (D.entity_id IN (SELECT DISTINCT ID from ASSET));
 ```
 
-Select distinct rows and insert into `ASSET_DATAPOINT` table:
+Insert unique values into `ASSET_DATAPOINT` table:
 ```
-INSERT INTO ASSET_DATAPOINT
-SELECT DISTINCT ON (timestamp, entity_id, attribute_name) *
-FROM DATATEMP
-ORDER BY timestamp DESC
+INSERT INTO asset_datapoint SELECT * FROM tmp_table ON CONFLICT DO NOTHING;
 ```
 
 Drop temp table:
-`DROP TABLE DATATEMP CASCADE;`
+`DROP TABLE tmp_table;`
 
 ## Selfsigned SSL
 To add the OpenRemote selfsigned certificate to the default java keystore `cacerts`:
