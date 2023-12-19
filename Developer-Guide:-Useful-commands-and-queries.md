@@ -159,7 +159,7 @@ Import the CSV files into this temp table:
 
 Remove values for assets that don't exist in the running system:
 ```
-DELETE FROM DATATEMP D WHERE NOT (D.entity_id IN (SELECT DISTINCT ID from ASSET));
+DELETE FROM tmp_table D WHERE NOT (D.entity_id IN (SELECT DISTINCT ID from ASSET));
 ```
 
 Insert unique values into `ASSET_DATAPOINT` table:
