@@ -149,7 +149,7 @@ copy (select ad.timestamp, a.name, ad.attribute_name, value from asset_datapoint
 ```
 
 ### Delete all asset datapoints older than N days
-`delete from asset_datapoint where timestamp < extract('epoch' from (current_timestamp - interval '5 days'))::bigint*1000;`
+`delete from asset_datapoint where timestamp < now() - INTERVAL '7 days';`
 
 ### Importing asset data points
 To import data points stored in multiple exports (with potential duplicates) then first create a temp table:
