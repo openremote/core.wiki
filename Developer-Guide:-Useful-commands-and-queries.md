@@ -28,6 +28,9 @@ Replace `<PROJECT_NAME>` with value used when creating the container with `docke
 
 For more details related to TimescaleDB backup/restore see [here](https://docs.timescale.com/self-hosted/latest/backup-and-restore/pg-dump-and-restore/).
 
+## Clear Syslogs older than 1 day
+`docker exec or-postgresql-1 psql -U postgres -d openremote -c "delete from syslog_event where timestamp < now() - INTERVAL '1day';"`
+
 ## Restart exited containers (without using `docker-compose up`)
 If the containers are exited then they can be restarted using the `docker` command, the startup order is important:
 
