@@ -3,7 +3,8 @@ Below is a short list of companies who actively offer and maintain integrations 
 As we are 100% open source we invite other companies to develop an integration. To be listed we only expect maintenance of these integrations. You can always [contact us](https://openremote.io/contact/) to get going.
 
 # Teltonika Telematics
-![TELTONIKA-Telematics](https://wiki.teltonika-networks.com/images/8/8e/TELTONIKA-VEHICLE-TELEMATICS_logo_BLUE_PNG.png)
+![TELTONIKA-Telematics](https://github.com/openremote/openremote/assets/11444149/3a1344b5-424c-4d29-b046-5aaa7b102cd0)
+
 
 [Teltonika Telematics](https://teltonika-gps.com/?utm_source=iotplatform&utm_medium=referral&utm_content=openremote) offers a range of vehicle telematics devices, like GPS trackers for road and sea vehicles, and more. With in-house R&D as well manufacturing facilities, it offers industrial grade solutions for any sort of fleet management requirement. Teltonika Telematics products can be connected seamlessly with OpenRemote, with industry-first complete, automatic payload recognition and full support for all Teltonika Telematics devices.
 
