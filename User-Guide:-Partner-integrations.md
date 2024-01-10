@@ -12,7 +12,7 @@ Documentation:
 - [OpenRemote - Fleet Management - Wiki](https://github.com/openremote/fleet-management/wiki)
 
 # Teltonika Networks 
-![TELTONIKA-NETWORKS](https://user-images.githubusercontent.com/11444149/231146406-21c838c7-bbae-47cd-a724-ffe2b8df550d.png)
+![TELTONIKA-NETWORKS](https://github.com/openremote/openremote/assets/11444149/9db89a89-6b50-4be6-b2b6-fb991c61062c)
 
 [Teltonika Networks](https://teltonika-networks.com/?utm_source=iotplatform&utm_medium=referral&utm_content=openremote) offers a range of network products such as gateways, routers, modems and switches. With in-house R&D as well manufacturing facilities, it offers industrial grade solutions. Their solutions connect easily with OpenRemote, e.g. using the MQTT broker.
 
