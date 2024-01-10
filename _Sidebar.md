@@ -71,7 +71,7 @@
 
 ### Domains
 * [[Energy Management|Tutorial: Create your Energy Management System]]
-* [[Fleet Management|Fleet Management: Overview]] 
+* [[Fleet Management|[https://github.com/openremote/fleet-management/wiki)](https://github.com/openremote/fleet-management/wiki)]] 
 
 ## Tutorials
 * [[Weather data using HTTP Agent|Tutorial: Open Weather API using HTTP Agent]]
