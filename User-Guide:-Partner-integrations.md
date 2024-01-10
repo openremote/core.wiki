@@ -2,14 +2,14 @@ Below is a short list of companies who actively offer and maintain integrations 
 
 As we are 100% open source we invite other companies to develop an integration. To be listed we only expect maintenance of these integrations. You can always [contact us](https://openremote.io/contact/) to get going.
 
-# Teltonika Networks 
-![TELTONIKA-NETWORKS](https://user-images.githubusercontent.com/11444149/231146406-21c838c7-bbae-47cd-a724-ffe2b8df550d.png)
+# Teltonika Telematics
+![TELTONIKA-Telematics](https://wiki.teltonika-networks.com/images/8/8e/TELTONIKA-VEHICLE-TELEMATICS_logo_BLUE_PNG.png)
 
-[Teltonika Networks](https://teltonika-networks.com/?utm_source=iotplatform&utm_medium=referral&utm_content=openremote) offers a range of network products such as gateways, routers, modems and switches. With in-house R&D as well manufacturing facilities, it offers industrial grade solutions. Their solutions connect easily with OpenRemote, e.g. using the MQTT broker.
+[Teltonika Telematics](https://teltonika-gps.com/?utm_source=iotplatform&utm_medium=referral&utm_content=openremote) offers a range of vehicle telematics devices, like GPS trackers for road and sea vehicles, and more. With in-house R&D as well manufacturing facilities, it offers industrial grade solutions for any sort of fleet management requirement. Teltonika Telematics products can be connected seamlessly with OpenRemote, with industry-first complete, automatic payload recognition and full support for all Teltonika Telematics devices.
 
 Documentation: 
-- [Teltonika Wiki - Integrating with OpenRemote](https://wiki.teltonika-networks.com/view/OpenRemote?utm_source=partner&utm_medium=referral&utm_campaign=teltonika-networks-openremote-wiki)
-- [OpenRemote Wiki - Manager APIs - MQTT Broker](https://github.com/openremote/openremote/wiki/User-Guide%3A-Manager-APIs#mqtt-api-mqtt-broker)
+- [OpenRemote with Fleet Management (FM)](https://wiki.teltonika-gps.com/view/OpenRemote_with_Fleet_Management_(FM))
+- [OpenRemote - Fleet Management - Wiki](https://github.com/openremote/fleet-management/wiki)
 
 # Teltonika Networks 
 ![TELTONIKA-NETWORKS](https://user-images.githubusercontent.com/11444149/231146406-21c838c7-bbae-47cd-a724-ffe2b8df550d.png)
