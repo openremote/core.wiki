@@ -8,7 +8,7 @@ As we are 100% open source we invite other companies to develop an integration. 
 [Teltonika Telematics](https://teltonika-gps.com/?utm_source=iotplatform&utm_medium=referral&utm_content=openremote) offers a range of vehicle telematics devices, like GPS trackers for road and sea vehicles, and more. With in-house R&D as well manufacturing facilities, it offers industrial grade solutions for any sort of fleet management requirement. Teltonika Telematics products can be connected seamlessly with OpenRemote, with industry-first complete, automatic payload recognition and full support for all Teltonika Telematics devices.
 
 Documentation: 
-- [OpenRemote with Fleet Management (FM)](https://wiki.teltonika-gps.com/view/OpenRemote_with_Fleet_Management_(FM))
+- [Teltonika Fleet Management with OpenRemote](https://wiki.teltonika-gps.com/view/OpenRemote_with_Fleet_Management_(FM))
 - [OpenRemote - Fleet Management - Wiki](https://github.com/openremote/fleet-management/wiki)
 
 # Teltonika Networks 
