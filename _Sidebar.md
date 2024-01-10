@@ -20,10 +20,6 @@
 
 * [[Assets, Agents and Attributes|User-Guide:-Assets,-Agents-and-Attributes]]
 
-### Domains
-
-* [[Fleet Management|Fleet Management: Overview]] 
-
 ### Agents/Protocols
 
 * [[Overview|User Guide: Agent Overview]]
@@ -73,6 +69,10 @@
 * [[Connect ESP32 or ESP8266 using MQTT|User-Guide:-Connect ESP32 or ESP8266 using MQTT]]
 * [[Firmware updating with Hawkbit|Developer-Guide:-Firmware-updating-with-Hawkbit]]
 * [[Partner Integrations|User-Guide:-Partner-integrations]]
+
+### Domains
+
+* [[Fleet Management|Fleet Management: Overview]] 
 
 ## Tutorials
 * [[Weather data using HTTP Agent|Tutorial: Open Weather API using HTTP Agent]]
