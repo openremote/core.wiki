@@ -63,7 +63,6 @@
 * [[Linking to Active Directory|Connecting-Keycloak-to-AD-with-LDAP-configuration]]
 
 ### Gateways & Devices
-
 * [[OpenRemote as Edge Gateway|User-Guide:-Edge Gateway]]
 * [[Auto provisioning devices and users|User-Guide:-Auto Provisioning]]
 * [[Connect ESP32 or ESP8266 using MQTT|User-Guide:-Connect ESP32 or ESP8266 using MQTT]]
@@ -71,7 +70,7 @@
 * [[Partner Integrations|User-Guide:-Partner-integrations]]
 
 ### Domains
-
+* [[Energy Management|Tutorial: Create your Energy Management System]]
 * [[Fleet Management|Fleet Management: Overview]] 
 
 ## Tutorials
@@ -81,7 +80,6 @@
 * [[Celcius to Fahrenheit with Flow|Tutorial: Change Celcius to Fahrenheit with Flow]]
 * [[Configure mobile app behaviour|Tutorial: Configure the mobile app]]
 * [[Simulating data in attribute|Tutorial: Simulating data with a simulator Agent]]
-* [[Create an Energy Management System|Tutorial: Create your Energy Management System]]
 
 ## Developer Guide
 
