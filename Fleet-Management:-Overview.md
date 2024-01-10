@@ -1,0 +1,1 @@
+To read more about the Fleet Management integration of OpenRemote, go to [[The tutorial|Tutorial: Create your Fleet Management System]]. 
