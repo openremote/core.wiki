@@ -154,8 +154,8 @@ The Insights page (see figure 11) allows you to create multiple dashboards withi
 * Share via the [iOS or Android console](https://github.com/openremote/openremote/wiki/User-Guide:-Consoles) and benefit push notifications (see figure 12).
 * Use seven types of widgets (or [extend with your own](https://github.com/openremote/openremote/wiki/Developer-Guide%3A-Widget-customization-on-Insights)): Chart, KPI, Gauge, Image, Map, Table and Attribute (with control).
 
-<kbd>![](https://user-images.githubusercontent.com/11444149/218694951-2534b19c-73a4-496d-a82d-9df982f3862c.png)</kbd>
-_Figure 11. The Insights view of the Smart City demo, showing a dashboard with four of the five types of widgets._
+<kbd>![](https://github.com/openremote/openremote/assets/11444149/5ec980ec-1404-4b4d-b79c-6f481812e81f)</kbd>
+_Figure 11. Example of an Insights dashboard, showing a dashboard with seven types of widgets._
 
 <kbd>![](https://github.com/openremote/openremote/assets/11444149/d91b44a9-e294-41af-b2c3-e09e52558cd9)</kbd>
 _Figure 12. The Insights view of the Manufacturer demo accessed via the consoles, showing how your dashboards easily turn into an app for your end users._
