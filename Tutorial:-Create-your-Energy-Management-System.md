@@ -82,7 +82,7 @@ Now can turn on the attribute 'Include forecast wind service' on your wind turbi
 
 If you also want to store the data for forecasted power to compare it with the actual values, take care you add the configuration items 'Has predicted data points', 'Read only', 'Rule state', and 'Store data points' for the attribute 'Power forecast'.
 
-Another option is to turn on the attribute 'Set wind actual value with forecast'. This is convenient if you can't get live power data for your wind turbine. The actual 'Power' will now also bet set by the forecast.
+Another option is to turn on the attribute 'Set wind actual value with forecast'. This is convenient if you can't get live power data for your wind turbine. The actual 'Power' will now also be set by the forecast.
 
 ## Electricity Consumer
 
