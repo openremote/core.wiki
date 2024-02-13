@@ -54,6 +54,10 @@ Kill them with:
 select pg_cancel_backend(pid);
 ```
 
+Pay attention to shared memory setting of postgres container; docker sets this very low by default and this will cause problems for any reasonable size DB, see here for info:
+
+* https://www.instaclustr.com/blog/postgresql-docker-and-shared-memory/#:~:text=Docker%20and%20SHM%2DSize&text=This%20means%20that%20instead%20of,default%2C%20this%20limit%20is%2064MB.
+
 More useful queries and maintenance operations can be found here:
 
 * https://wiki.postgresql.org/wiki/Index_Maintenance
