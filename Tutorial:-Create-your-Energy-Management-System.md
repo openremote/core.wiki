@@ -38,13 +38,13 @@ _Figure 3. The Wind Turbine Asset (Your wind) with the respective attributes._
 To configure and connect your PV Solar asset to your own solar system you can use the Agents. Most importantly you need to connect the actual power (the attribute called power) and the energy meter value (the attribute called energy export total). In this example we connect a solar system from Solar Edge. 
 First add an HTTP Agent and configure the Base URI and the Request Headers to connect to your Solar Edge system (see figure 4). 
 
-<kbd>![SolarEdge HTTP Agent](https://github.com/openremote/Documentation/blob/master/manuscript/figures/EMS%20-%20Solar%20Edge%20Agent.png)</kbd>
+<kbd>![SolarEdge HTTP Agent](https://github.com/openremote/openremote/assets/11444149/0925e3a5-6921-4568-8f15-e2e8f7aeabf9)</kbd>
 _Figure 4. The HTTP Agent, configured to connect to Solar Edge._
 
 Secondly, select your solar asset, select 'Modify' (on the upper right of the asset page) and connect the power attribute of the PV Solar Asset to this Agent. To do this uncollapse the power attribute, add the configuration item 'agent link', and add the required parameters (see figure 5). Also add the configuration items 'Rule state' (so you can use the attribute in rules) and 'Read only' (so you can't accidentally write a value in the 'VIEW' mode). Note the +/- sign convention, relevant for the optimisation to work: we use + for consumption and - for production. So in this case, as we are looking at power production, the power values should be negative. 
-In a similar manner you can connect the 'Energy export total' attribute to the energy meter value.   
+In a similar manner you can connect the 'Energy export total' attribute to the energy meter value.  
 
-<kbd>![Solar Agent link](https://github.com/openremote/Documentation/blob/master/manuscript/figures/EMS%20-%20Solar%20Power%20Agent%20Link.png)</kbd>
+<kbd>![Solar Agent link](https://github.com/openremote/openremote/assets/11444149/95bd1f1b-a78d-4acb-9c48-4887aa481037)</kbd>
 _Figure 5. The connection of the power attribute in your solar asset, using 'Agent link'._
 
 #### Forecast service
@@ -141,7 +141,7 @@ In some cases you also want to connect to your charger, and make the vehicle a c
 * In case you can't control the power setpoint on your vehicle. You will need to link the 'Power setpoint' of your charger to your charging system, using any of the existing [Agent Protocol options](https://github.com/openremote/openremote/wiki/User-Guide%3A-Agent-Overview). In addition you can use the 'Flow editor' to link the 'Power setpoint' of your vehicle to the 'Power setpoint' of your charger. The optimisation will now set the 'Power setpoint' of your vehicle, which will then be forwarded to the 'Power setpoint' of your charger.
 * In case you want the optimisation to consider both the 'Power import max' of your charger as well of the vehicle, to take the lowest of the two for the 'Power setpoint'. 
 
-<kbd>![Energy schedule JSON format](https://github.com/openremote/Documentation/blob/master/manuscript/figures/EMS%20-%20Energylevel%20schedule%20format.png)</kbd>
+<kbd>![Energy schedule JSON format](https://github.com/openremote/openremote/assets/11444149/66427609-c63f-42d3-b66d-f65331a9b673)</kbd>
 
 _Figure 6. The Energy schedule is in a JSON format as shown. Each day of the week (seven days) specifies the required energy level percentage for each hour of the day, starting at midnight. So in the above example the vehicle battery needs to be charged to 90% at 8am on each day_
 
@@ -155,11 +155,11 @@ In this tutorial we just simulate values by adding a simulator profile. To do th
 * Add the Parameter 'Replay Data' to 'Agent link' (see figure 7) 
 * Fill in the prices you want to use per time stamp. Note these are costs, so usually positive for import tariffs and negative for export tariffs (see figure 8 for an example).
 
-<kbd>![Replay data within Agent link](https://github.com/openremote/Documentation/blob/master/manuscript/figures/EMS%20-%20Supplier%20Agen%20link%20Replay%20Data.png)</kbd>
+<kbd>![Replay data within Agent link](https://github.com/openremote/openremote/assets/11444149/5d77905e-b4f2-43f1-a9ea-1c03789c23a2)</kbd>
 
 _Figure 7. Selecting the parameter 'Replay data' within the 'Agent link' configuration item_
 
-<kbd>![Supplier tariff export](https://github.com/openremote/Documentation/blob/master/manuscript/figures/EMS%20-%20Supplier%20Tariff%20Export.png)</kbd>
+<kbd>![Supplier tariff export](https://github.com/openremote/openremote/assets/11444149/0065478d-a287-4d18-946a-bf18e0290e6e)</kbd>
 
 _Figure 8. An example for the 'Replay data' for the Export tariff you want to use, indicating a tariff per timestamp (seconds). The negative value indicates you are earning money_
 
@@ -178,7 +178,7 @@ You have now set everything to run your optimisation. Once optimisation is enabl
 * Take the Energy level schedule of your vehicle into considerations as well as their Energy level percentage min, and always take care that the energy levels are met in time.
 * Prioritise the different batteries, in this case your static battery and your vehicle, based on the so called Levelised cost of Storage (LCOS). LCOS is the additional costs of charging or discharging a battery. It reflects the costs of your battery divided by the capacity times the maximum number of charging cycles, so representing an amortisation. This can be implemented by adding the optional attributes 'Tariff import' and 'Tariff export' to your Electric vehicle asset and your Battery. Note that you should keep the 'Tariff import' value for your vehicle at '0' as charging your vehicle is anyhow required to be able to drive, and the optimisation will not introduce extra charge cycles. We haven't included this in our tutorial and recommend to read-up expert articles before applying. 
 
-<kbd>![EMS asset tree](https://github.com/openremote/Documentation/blob/master/manuscript/figures/EMS%20-%20Asset%20tree%20and%20optimisation.png)</kbd>
+<kbd>![EMS asset tree](https://github.com/openremote/openremote/assets/11444149/6b37d6d5-aa4a-45f6-80cd-64a637c8cb28)</kbd>
 
 _Figure 9. The asset tree of your EMS on the left, with the Optimisation asset selected_
 
