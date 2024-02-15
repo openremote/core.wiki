@@ -4,7 +4,7 @@ OpenRemote can be used as an Energy Management System (EMS) for your own microgr
 
 In this electricity example, we will connect a series of electricity producers: solar panels and a wind turbine, an electricity consumer: an energy meter, a static battery, and a charger with an electric vehicle. We are adding the forecasting services for both production and consumption and connecting the agile supplier tariffs. Finally, the optimisation service will control the setpoint power of the battery, as well as the vehicle and calculate your savings. 
 
-<kbd>![Overview EMS](https://github.com/openremote/Documentation/blob/master/manuscript/figures/EMS%20overview.jpg)</kbd>
+<kbd>![Overview EMS](https://github.com/openremote/openremote/assets/11444149/f4d31d73-8649-4b72-baa3-0934483f9449)</kbd>
 _Figure 1. Overview of Energy Management System and all the elements._
 
 ## Set up OpenRemote and customisation
@@ -27,10 +27,10 @@ An optimisation asset represents the optimisation service. It will take into acc
 
 We are first adding the (renewable) energy production, by adding a PV solar Asset (Your solar) and a Wind turbine Asset (Your wind). Both need to be added as children of the Optimisation Asset. These assets include a series of standard attributes as shown in figure 2 and 3.
 
-<kbd>![Solar Asset](https://github.com/openremote/Documentation/blob/master/manuscript/figures/EMS%20-%20Solar%20Asset.png)</kbd>
+<kbd>![Solar Asset](https://github.com/openremote/openremote/assets/11444149/64231da6-429e-4e94-bfa2-932b0d4a6cf7)</kbd>
 _Figure 2. The PV Solar asset (Your solar) with the respective attributes._
 
-<kbd>![Wind Asset](https://github.com/openremote/Documentation/blob/master/manuscript/figures/EMS%20-%20Wind%20turbine%20Asset.png)</kbd>
+<kbd>![Wind Asset](https://github.com/openremote/openremote/assets/11444149/b05ae14c-15b0-4ccb-9b00-467834d392e7)</kbd>
 _Figure 3. The Wind Turbine Asset (Your wind) with the respective attributes._
 
 ### PV Solar Asset
