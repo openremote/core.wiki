@@ -98,15 +98,16 @@ Through Firebase, together with the use of FCM tokens, you can set this up for y
 2. When on the 'Project Overview' page, create a new app for your preferred platform; such as Android and iOS.
 3. Fill in the correct details for your app, and follow the steps respectively. These should be no different than any other Android/iOS app.
 
-After your config files are placed in the correct folder, (normally named `google-services.json` and `GoogleService-info.plist`)<br />
+After your config files are placed in the correct folder, (normally `google-services.json` and `GoogleService-info.plist`)<br />
 and the Firebase Gradle dependencies have been added to your project, you are good to go!
 
 ### Configure Manager to send push notifications
 
 To complete the setup process, you should configure the manager to send push notifications to the correct address on Firebase.<br />
 
-> Be sure that the `OR_FIREBASE_CONFIG_FILE` environment variable is set to the correct path. Forks of OpenRemote should be correctly configured,<br />
-> but custom projects might need additional attention. We normally use `/deployment/manager/fcm.json`.
+> Be sure that the `OR_FIREBASE_CONFIG_FILE` environment variable is set to the correct path.<br />
+> Forks of OpenRemote should be correctly configured, but custom projects might need additional attention.<br />
+> We normally use `/deployment/manager/fcm.json`.
 
 1. Go to your Firebase project at https://console.firebase.google.com
 2. Using the gear icon on the left menu, you can open the 'Project settings'. Open it and go to the 'Service accounts' tab.
