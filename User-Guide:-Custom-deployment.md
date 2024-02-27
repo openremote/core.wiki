@@ -10,7 +10,8 @@ In this guide we will go through the first time setting up your [custom project]
 Then initialize and update the openremote submodule with `git submodule init` and `git submodule update --rebase --remote` from your custom project directory after cloning the repo. This is easiest if you have an [SSH-key in your Github account](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
 3. [Set up your IDE](https://github.com/openremote/openremote/wiki/Developer-Guide%3A-Setting-up-an-IDE). Note that Application run configurations are already prepared when using this template. \
 Use `docker-compose -f profile\dev-testing.yml up --build -d` and run the 'Custom Deployment' configuration. You should have two containers running in Docker, and the manager through your IDE.
-4. Next we serve the Manager UI from the `/openremote/ui/app/manager` directory with `npm run serve -- --env config=..\..\..\..\deployment\manager\app`.
+4. Run the modelWatch gradle task to build the typescript model `./gradlew modelWatch`
+5. Next we serve the Manager UI from the `/openremote/ui/app/manager` directory with `npm run serve -- --env config=..\..\..\..\deployment\manager\app`.
 
 With that done you should be looking at the manager on http://localhost:9000/manager/ (log in with admin/secret)
 
