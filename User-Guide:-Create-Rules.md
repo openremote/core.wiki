@@ -3,7 +3,7 @@ OpenRemote has its own rules engine which can be used for a wide range of functi
 Rules can be built within global rulesets, allowing them to use any attribute across the different realms. Alternatively, if you select a specific realm or asset, the ruleset will only be able to use rules with attributes within the asset, or any of it child assets.
 
 Rules include a scheduler option which allows for rules to be planned and occurrences to be repeated. Rules can also be enabled or disabled.
-![Manager Rules Scheduler](https://github.com/openremote/Documentation/blob/master/manuscript/figures/Manager%20-%20Rules%20scheduler.png)
+![Manager Rules Scheduler](https://github.com/openremote/openremote/assets/11444149/42b1cb36-1812-4e2b-aa88-b03a0824aa85)
 
 # WHEN-THEN rules
 
