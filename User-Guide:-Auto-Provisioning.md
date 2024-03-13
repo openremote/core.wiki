@@ -219,6 +219,11 @@ qQ==
 ```
 </details>
 
+This must be formatted for use in the JSON payload by replacing new line characters with embedded new line characters, an example command to do this:
+```
+awk ‘NF {sub(/\r/, “”); printf “%s\n”,$0;}’
+```
+
 # Obtaining an asset template
 1. Log into the `Manager UI` and navigate to the asset viewer
 1. Create then select an asset of the same type that you want to use in the template then select the asset ID from the address bar (e.g. `https://staging.demo.openremote.io/manager/?realm=smartcity#/assets/false/2K3nSg148fnzlSlaem0kkh` -> `2K3nSg148fnzlSlaem0kkh`)
