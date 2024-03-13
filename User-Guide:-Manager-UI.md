@@ -136,7 +136,7 @@ _Figure 9. Flow rules to process data_
 
 ## Groovy Rules
 
-Groovy rules are intended for more advanced processing and automation (see an example in figure 10). For more information see [Groovy Rules](https://github.com/openremote/openremote/wiki/User-Guide%3A-Create-Rules-with-Groovy-Editor).
+Groovy rules are intended for more advanced processing and automation (see an example in figure 10). For more information see [[Groovy Rules|User-Guide:-Groovy Rules]].
 
 <kbd>![](https://github.com/openremote/Documentation/blob/master/manuscript/figures/Manager%20-%20Rules%20Groovy.png)</kbd>
 _Figure 10. Groovy rules for more advanced processing, logic or automation_
