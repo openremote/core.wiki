@@ -53,7 +53,7 @@
 * [[Create Rules|User-Guide:-Create Rules]]
 * [[When-Then Rules|User-Guide:-Use WHEN-THEN Rules]]
 * [[Flow Rules|User-Guide:-Use Flow Rules]]
-* [[Groovy Rules|User-Guide:-Create Rules with Groovy Editor]]
+* [[Groovy Rules|User-Guide:-Groovy Rules]]
 * [[Forecasting|User-Guide:-Forecasting]]
 
 
