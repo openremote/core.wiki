@@ -1,34 +1,68 @@
-Groovy is a programming language that can seamlessly work together with Java. Groovy rules are written in Groovy, and so offer the most freedom compared to other rule types. Groovy rules can interact with a number of objects that are exposed to the scripting engine.
+Groovy Rules are written in Groovy, a programming language that can seamlessly work together with Java. These rules are capable of performing any task that OpenRemote allows rules to do and are intended for scenarios too complex to be defined by [[When-Then Rules|User-Guide:-Use WHEN-THEN Rules]] or [[Flow Rules|User-Guide:-Use Flow Rules]]. Users with programming experience may prefer to write rules in Groovy, regardless of their complexity.
 
-These rules are capable of everything OpenRemote allows rules to do and are intended for rules that are too complex to be defined in other editors. Users who have experience in programming may prefer to write rules in Groovy regardless of rule complexity.
+Groovy Rules can be created in the technical manager and have to be written manually. The following sections give more information on how to create your own Groovy Rules.
 
-Groovy rules can be created in the technical manager and need to be written manually.
+# How do Groovy Rules work?
 
-# How do Groovy rules work?
+Groovy Rules work using a Groovy scripting engine. Rules are parsed and various objects are bound. The rules are subsequently registered, ordered from top to bottom within a ruleset.
 
-Groovy rules work using a Groovy scripting engine. Rules are parsed and various objects are bound:
+List of objects:
 
-```LOG``` provides basic logging functionality using ```java.util.logging.Logger``` .
+* `LOG` provides basic logging functionality using `java.util.logging.Logger`
 
-```rules``` provides access to the ruleset. This is how individual rules are added to the ruleset. [Relevant class in source.](https://github.com/openremote/openremote/blob/master/manager/src/main/java/org/openremote/manager/rules/RulesBuilder.java)
+* `rules` provides access to the ruleset. This is how individual rules are added to the ruleset. [Relevant class in source](https://github.com/openremote/openremote/blob/master/manager/src/main/java/org/openremote/manager/rules/RulesBuilder.java)
 
-```assets``` provides access to relevant assets. [Relevant class in source.](https://github.com/openremote/openremote/blob/master/model/src/main/java/org/openremote/model/rules/Assets.java)
+* `assets` provides access to relevant assets. [Relevant class in source](https://github.com/openremote/openremote/blob/master/model/src/main/java/org/openremote/model/rules/Assets.java)
 
-```users``` provides access to relevant users. [Relevant class in source.](https://github.com/openremote/openremote/blob/master/model/src/main/java/org/openremote/model/rules/Users.java)
+* `users` provides access to relevant users. [Relevant class in source](https://github.com/openremote/openremote/blob/master/model/src/main/java/org/openremote/model/rules/Users.java)
 
-```notifications``` provides the ability to send notifications. [Relevant class in source.](https://github.com/openremote/openremote/blob/master/manager/src/main/java/org/openremote/manager/rules/facade/NotificationsFacade.java)
+* `notifications` provides the ability to send notifications. [Relevant class in source](https://github.com/openremote/openremote/blob/master/manager/src/main/java/org/openremote/manager/rules/facade/NotificationsFacade.java)
 
-The rules are then registered, ordered from top to bottom within a ruleset.
 
-# Example Groovy rules
+# Example Groovy Rules
+In this section you can find code templates and corresponding examples on how to use Groovy Rules.
 
-Here are a few examples for your reference:
-## Control a Group
-By adding this [Group Control Groovy Rule ](https://github.com/openremote/openremote/blob/master/test/src/test/resources/org/openremote/test/rules/ChildAssetControl.groovy) for each group asset, you can control all these child assets at the same time, just by creating the corresponding attributes of the children (same name and type) in the parent asset. Take an example of controlling all lights in a building: by creating an 'onOff' (boolean) attribute in the building asset you can control all lights, which are children of that building asset, at the same time. Note that you create a [Control Groovy rule](https://github.com/openremote/openremote/blob/master/test/src/test/resources/org/openremote/test/rules/ChildAssetControl.groovy) for each parent asset and adjust the parentAssetID to the ID of the parent asset. You can find the ID in the URL of the asset page. Additionally, don't forget to add the configuration item 'Rule state' to the attribute of both the parent and child assets.
+## Groovy Rule templates:
+* [Group Control Rule](https://github.com/openremote/openremote/blob/master/test/src/test/resources/org/openremote/test/rules/ChildAssetControl.groovy)
+
+## Example: Group Control
+![OpenRemote groovy group control example image](https://github.com/igorrutka/Wiki-Writing/assets/107846439/bde44aaa-899e-4460-b7d8-d8718e4d140a)
+_Example: Group Control. The asset group along with the attributes and configuration items used in this example._
+
+This example demonstrates how to control multiple lights simultaneously. We will use a generic `Thing Asset` for demonstration purposes but you can replace it with your own asset type. If you already have an asset group you can skip steps 1-3.
+
+1. Create asset:
+   * Go to the `Assets` page and click the `+` icon
+   * Select the `Thing Asset` and name it **Lights Controller**
+   * Click `ADD` to create the asset
+
+2. Create on/off attribute with rule state:
+   * Select the **Lights Controller** asset and click on `MODIFY`
+   * Click on `+ ADD ATTRIBUTE`
+   * Create an attribute with:
+      * Type: `Custom attribute`
+      * Name: `onOff`
+      * Value type: `Boolean`
+   * Click `ADD`
+   * Click on the `>` icon of the newly created `onOff` attribute and click on `+ ADD CONFIGURATION ITEMS`
+   * Select `Rule state` and click `ADD`
+   * Click `SAVE` to save the changes
+   * Create 2 additional assets by clicking the `❐` copy icon, name the assets **Light 1** and **Light 2**
+   * Click on `VIEW` to return to the asset view
+   
+
+3. Create asset group:
+   * Select **Light 1** and **Light 2** from the assets list, and drag them over to **Lights controller**
+
+4. Create rule:
+   * Select the **Lights Controller** asset and note down its asset ID (the last part of the URL, see above figure)
+   * Go to the `Rules` page, click the `+` icon, and select `Groovy`. A basic Groovy Rule example will appear in the code editor, remove this example
+   * Copy the [Group Control Rule](https://github.com/openremote/openremote/blob/master/test/src/test/resources/org/openremote/test/rules/ChildAssetControl.groovy) into the code editor
+   * In the code editor, replace the asset ID of the `parentAssetId` variable with the asset ID of your **Lights Controller** asset
+   * Name the rule **Lights Controller rule** and click `SAVE`
+
+After following the above steps, you should be able to control **Light 1** and **Light 2** simultaneously by clicking on the `On off` button of the **Lights Controller**. You can still control lights individually, but their value is overwritten each time the **Lights Controller** is used. You can use this rule as a starting point for your own custom group rules.
 
 # See Also
-
 - [[Create Rules|User-Guide:-Create Rules]]
-- [[Use WHEN-THEN Rules|User-Guide:-Use WHEN-THEN Rules]]
-- [[Use Flow Rules|User-Guide:-Use Flow Rules]]
-- [[Manager UI Guide|User-Guide:-Manager-UI]]
+- [[Manager UI|User-Guide:-Manager-UI]]
