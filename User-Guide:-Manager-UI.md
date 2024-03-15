@@ -21,7 +21,7 @@ The `Assets` page lets you view and modify assets and their attributes. You will
 
 The Info and Attribute panels will give an overview of all attributes and their value. These can hold meta-, sensor-, or control-data. For attributes of which the value can be changed via the UI, and for which you have the 'write' role as a user, you can type a value and press 'enter' or press the `send` arrow on the right (e.g. in below example the 'Manufacturer', 'Model' and 'Notes' attributes are manual inputs). Other attribute values could be live readings from sensors or are automatically updated by Rules.
 
-<kbd>![](https://github.com/openremote/Documentation/blob/master/manuscript/figures/Manager%20-%20Ozone%20Asset.png)</kbd>
+<kbd>![](https://github.com/openremote/openremote/assets/11444149/068de906-b89a-4c65-a217-d3367b331260)</kbd>
 _Figure 2. An asset of the type 'environment'_
 
 ## Create an asset
