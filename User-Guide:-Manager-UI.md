@@ -180,14 +180,14 @@ OpenRemote currently supports 8 languages: English, German, French, Spanish, Por
 
 The logs page shows information, warnings and errors of the different activities of OpenRemote. You can use it to understand the behaviour of the whole platform or debug issues, e.g. errors connecting agent with device.
 
-<kbd>![](https://github.com/openremote/Documentation/blob/master/manuscript/figures/Manager%20-%20Logs.png)</kbd>
+<kbd>![](https://github.com/openremote/openremote/assets/11444149/d7e445f4-a6fe-4e8d-a2ee-809ecbacdc83)</kbd>
 _Figure 14. The Logs page to evaluate system behaviour._
 
 ## Account
 
 On the Account page you can (re)set you personal information or password. You can also monitor your past sessions or enable 2FA via an Authenticator (default disabled).
 
-<kbd>![](https://github.com/openremote/Documentation/blob/master/manuscript/figures/Manager%20-%20Account%20(2).png)</kbd>
+<kbd>![](https://github.com/openremote/openremote/assets/11444149/6531c023-496e-4234-889c-7c61a755b8cb)</kbd>
 _Figure 15. The account page with contact details (left) and reset passwords (right)._
 
 ## Users and Roles
@@ -198,12 +198,12 @@ You can also give a user restricted access to one or more assets. Note that you 
 
 An example of using 'restricted access' is when you are connecting up an apartment complex and you want each tenant only to have access to the assets of his or her apartment. By leaving out the configuration item 'Access restricted user read/write' for some attributes, you can hide these from the tenant.
 
-<kbd>![](https://github.com/openremote/Documentation/blob/master/manuscript/figures/Manager%20-%20restricted%20user.png)</kbd>
+<kbd>![](https://github.com/openremote/openremote/assets/11444149/30ff4a02-06eb-4571-ac8e-a3b623197cb3)</kbd>
 _Figure 16. Creating users for a selected realm and assigning roles_
 
 Same for Roles, with the correct permissions, you can create and edit roles. These roles define which parts of the system a user is allowed to Read or Write, e.g. system settings, assets, attributes, map, or rules. Also see the userguide: [Realms, users and roles](https://github.com/openremote/openremote/wiki/User-Guide%3A-Realms%2C-users-and-roles).
 
-<kbd>![](https://github.com/openremote/Documentation/blob/master/manuscript/figures/Manager%20-%20Roles.png)</kbd>
+<kbd>![](https://github.com/openremote/openremote/assets/11444149/8f94ff1a-ccc5-4aac-a4ac-0b04f333f1f8)</kbd>
 _Figure 17. Roles are made of a set of permissions_
 
 ## Realms
@@ -212,7 +212,7 @@ Only the Master realm Admin user can create `Realms` by accessing the master rea
 
 You can create a realm by adding a `realmname` name (single word, lower case letters), and a `Friendly name`. You can (temporarily) disable realms, which blocks access for any user.    
 
-<kbd>![](https://github.com/openremote/Documentation/blob/master/manuscript/figures/Manager%20-%20Realms.png)</kbd>
+<kbd>![](https://github.com/openremote/openremote/assets/11444149/13ddd721-21b0-496f-98c2-fbff619cf82e)</kbd>
 _Figure 18. Realms can be created to manage multiple independent projects within one OpenRemote instance_
 
 Also see the userguide: [Realms, users and roles](https://github.com/openremote/openremote/wiki/User-Guide%3A-Realms%2C-users-and-roles).
@@ -221,7 +221,7 @@ Also see the userguide: [Realms, users and roles](https://github.com/openremote/
 
 If you are an OEM, developing and producing your own hardware, you can provision your devices and OpenRemote to automatically have your devices connecting, once they get online. Using certificates (we currently support X.509) your devices will register and automatically generate and connect to an asset of a defined type in the OpenRemote Manager (see figure 18). For details, check out the wiki about ['Auto provisioning'](https://github.com/openremote/openremote/wiki/User-Guide%3A-Auto-Provisioning).
 
-<kbd>![](https://github.com/openremote/Documentation/blob/master/manuscript/figures/Manager%20-%20Auto%20provisioning%20.png)</kbd>
+<kbd>![](https://github.com/openremote/openremote/assets/11444149/20e8ef89-fc7b-43f6-928e-dc2fb7448389)</kbd>
 _Figure 19. Auto provisioning of devices_
 
 ## Appearance
@@ -239,7 +239,7 @@ The Manager APIs let you interact with OpenRemote without using the UI. This can
 
 Service users can be created on the `Users` page, and selecting `Add user` in the `Service user` panel (see figure 21). The `Username` (ClientID) can be set using letters, dashes, and numbers, while the `Secret` will be generated automatically once saved. Note that you also select the role(s).
 
-<kbd>![](https://github.com/openremote/Documentation/blob/master/manuscript/figures/Manager%20-%20Service%20Users.png)</kbd>
+<kbd>![](https://github.com/openremote/openremote/assets/11444149/704fd23a-c1c5-4b4a-a569-40334a5ba2a0)</kbd>
 _Figure 21. Creating service users, with Username, Secret and Roles for a selected Realm_
 
 ## HTTP, MQTT, and Websocket
