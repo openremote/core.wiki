@@ -203,7 +203,7 @@ By linking assets to users, the system will understand which users are connected
 When, next to linking an asset to a user, you also set the Realm role to 'Restricted User', users will only have access to the assets they are linked to. Note that you additionally have to indicate on the assets which attributes of the asset they have access to. To do that, set the configuration item 'Access restricted user read/write' on the attribute ([see 'Configure attributes'](https://github.com/openremote/openremote/wiki/User-Guide:-Manager-UI#configure-attributes)). 
 
 <kbd>![](https://github.com/openremote/openremote/assets/11444149/d3f366df-7607-4546-802a-0aece0d25332)</kbd>
-_Figure 16. Creating users for a selected realm, assigning roles. Additionally he is made a 'restricted user' linked to only 6 assets. _
+_Figure 16. Creating users for a selected realm, assigning roles. Additionally he is made a 'restricted user' linked to only 6 assets._
 
 ## Roles
 
