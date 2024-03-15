@@ -15,7 +15,7 @@ The Flow rules model is intended for application users which want to link attrib
 
 # Groovy rules
 
-Groovy rules scripting language is available within the (Technical) manager and can be used for complex rules. They have the most flexibility but also need clear understanding of the Groovy language especially to prevent errors. For more details and an example see [User Guide: Create Rules with Groovy](https://github.com/openremote/openremote/wiki/User-Guide%3A-Create-Rules-with-Groovy-Editor).
+Groovy Rules scripting language is available within the (Technical) manager and can be used for complex rules. They have the most flexibility, but also need a clear understanding of the Groovy language, especially to avoid mistakes. For more details, see [[Groovy Rules|User Guide: Groovy Rules]].
 
 # See Also
 
