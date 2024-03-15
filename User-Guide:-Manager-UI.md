@@ -190,18 +190,24 @@ On the Account page you can (re)set you personal information or password. You ca
 <kbd>![](https://github.com/openremote/openremote/assets/11444149/6531c023-496e-4234-889c-7c61a755b8cb)</kbd>
 _Figure 15. The account page with contact details (left) and reset passwords (right)._
 
-## Users and Roles
+## Users and access configuration 
 
-If you have the correct access rights (role or permissions) for it you can also create new Users for the selected realm and set the roles of a user. 
+If you have the correct access rights (role or permissions) for it you can also create new Users for the selected realm and set the roles and access of a user. 
 
-You can also give a user restricted access to one or more assets. Note that you additionally have to set a configuration item 'Access restricted user read/write' on each attribute you want to give the user access to ([see 'Configure attributes'](https://github.com/openremote/openremote/wiki/User-Guide:-Manager-UI#configure-attributes)). 
+### Link assets to users 
 
-An example of using 'restricted access' is when you are connecting up an apartment complex and you want each tenant only to have access to the assets of his or her apartment. By leaving out the configuration item 'Access restricted user read/write' for some attributes, you can hide these from the tenant.
+By linking assets to users, the system will understand which users are connected to a specific asset. Consequently you can create a rule such as "When any temperature sensor measures more than 100 degree, send an email to the linked user".
 
-<kbd>![](https://github.com/openremote/openremote/assets/11444149/30ff4a02-06eb-4571-ac8e-a3b623197cb3)</kbd>
-_Figure 16. Creating users for a selected realm and assigning roles_
+### Restricted user
 
-Same for Roles, with the correct permissions, you can create and edit roles. These roles define which parts of the system a user is allowed to Read or Write, e.g. system settings, assets, attributes, map, or rules. Also see the userguide: [Realms, users and roles](https://github.com/openremote/openremote/wiki/User-Guide%3A-Realms%2C-users-and-roles).
+When, next to linking an asset to a user, you also set the Realm role to 'Restricted User', users will only have access to the assets they are linked to. Note that you additionally have to indicate on the assets which attributes of the asset they have access to. To do that, set the configuration item 'Access restricted user read/write' on the attribute ([see 'Configure attributes'](https://github.com/openremote/openremote/wiki/User-Guide:-Manager-UI#configure-attributes)). 
+
+<kbd>![](https://github.com/openremote/openremote/assets/11444149/d3f366df-7607-4546-802a-0aece0d25332)</kbd>
+_Figure 16. Creating users for a selected realm, assigning roles. Additionally he is made a 'restricted user' linked to only 6 assets. _
+
+## Roles
+
+With the correct permissions, you can create and edit roles. These roles define which parts of the system a user is allowed to Read or Write, e.g. system settings, assets, attributes, map, or rules. Also see the userguide: [Realms, users and roles](https://github.com/openremote/openremote/wiki/User-Guide%3A-Realms%2C-users-and-roles).
 
 <kbd>![](https://github.com/openremote/openremote/assets/11444149/8f94ff1a-ccc5-4aac-a4ac-0b04f333f1f8)</kbd>
 _Figure 17. Roles are made of a set of permissions_
