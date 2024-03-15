@@ -19,11 +19,11 @@ Groovy rules scripting language is available within the (Technical) manager and 
 
 # See Also
 
-- [[Use WHEN-THEN Rules|User-Guide:-Use WHEN-THEN Rules]]
-- [[Use Flow Rules|User-Guide:-Use Flow Rules]]
-- [[Create Groovy Rules|User-Guide:-Create Rules with Groovy Editor]]
+- [[WHEN-THEN Rules|User-Guide:-Use WHEN-THEN Rules]]
+- [[Flow Rules|User-Guide:-Use Flow Rules]]
+- [[Groovy Rules|User Guide: Groovy Rules]]
 - [Quick Start](https://github.com/openremote/openremote/blob/master/README.md)
-- [[Manager UI Guide|User-Guide:-Manager-UI]]
+- [[Manager UI|User-Guide:-Manager-UI]]
 - [Creating an HTTP Agent](https://github.com/openremote/openremote/wiki/User-Guide%3A-HTTP-Agent)
 - [[Custom Deployment|User-Guide:-Custom-deployment]]
 - [Setting up an IDE](https://github.com/openremote/openremote/wiki/Developer-Guide%3A-Setting-up-an-IDE)
