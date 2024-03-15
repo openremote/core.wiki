@@ -29,7 +29,7 @@ In this section you can find code templates and corresponding examples on how to
 ![OpenRemote groovy group control example image](https://github.com/igorrutka/Wiki-Writing/assets/107846439/bde44aaa-899e-4460-b7d8-d8718e4d140a)
 _Example: Group Control. The asset group along with the attributes and configuration items used in this example._
 
-This example demonstrates how to control multiple lights simultaneously. We will use a generic `Thing Asset` for demonstration purposes but you can replace it with your own asset type. If you already have an asset group you can skip steps 1-3.
+This example demonstrates how to control multiple lights simultaneously. We will use a generic `Thing Asset` for demonstration purposes but you can replace it with your own asset type. If you already have an asset group with `Rule state` configuration, you can skip steps 1-3.
 
 1. Create asset:
    * Go to the `Assets` page and click the `+` icon
