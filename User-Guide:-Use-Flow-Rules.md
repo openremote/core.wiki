@@ -31,6 +31,4 @@ A flow rule is generated backwards. The system goes through every output node an
 # See Also
 
 - [[Create Rules|User-Guide:-Create Rules]]
-- [[Create Groovy Rules|User-Guide:-Create Rules with Groovy Editor]]
-- [[Use WHEN-THEN Rules|User-Guide:-Use WHEN-THEN Rules]]
-- [[Manager UI Guide|User-Guide:-Manager-UI]]
+- [[Manager UI|User-Guide:-Manager-UI]]
