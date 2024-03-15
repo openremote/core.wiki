@@ -5,21 +5,21 @@ Rules can be built within global rulesets, allowing them to use any attribute ac
 Rules include a scheduler option which allows for rules to be planned and occurrences to be repeated. Rules can also be enabled or disabled.
 ![Manager Rules Scheduler](https://github.com/openremote/openremote/assets/11444149/42b1cb36-1812-4e2b-aa88-b03a0824aa85)
 
-# WHEN-THEN rules
+# When-Then Rules
 
-The WHEN-THEN rules object model is intended for application users, to create event based workflow rules, using a front-end UI. It allows you to select any attribute for the left hand side condition and right hand side action. You can additionally send notifications, use timers and use webhooks for actions. For more details and an example see [User Guide: Use When Then Rules](https://github.com/openremote/openremote/wiki/User-Guide%3A-Use-When-Then-Rules).
+The When-Then Rules object model is intended for application users, to create event based workflow rules, using a front-end UI. It allows you to select any attribute for the left hand side condition and right hand side action. You can additionally send notifications, use timers and use webhooks for actions. For more details, see [[When-Then Rules|User Guide: Use When Then Rules]].
 
-# Flow rules
+# Flow Rules
 
-The Flow rules model is intended for application users which want to link attributes together, using a conversion. Its main purpose is to allow linking of attributes (eg. a KNX switch with a Velbus light) or processing of attributes to create new 'virtual' attributes (eg. The energy consumption is the sum of three individual sub-meters). For more details and an example see [User Guide: Use Flow Rules](https://github.com/openremote/openremote/wiki/User-Guide%3A-Use-Flow-Rules).
+The Flow Rules model is intended for application users which want to link attributes together, using a conversion. Its main purpose is to allow linking of attributes (eg. a KNX switch with a Velbus light) or processing of attributes to create new 'virtual' attributes (eg. The energy consumption is the sum of three individual sub-meters). For more details, see [[Flow Rules|User Guide: Use Flow Rules]].
 
-# Groovy rules
+# Groovy Rules
 
 Groovy Rules scripting language is available within the (Technical) manager and can be used for complex rules. They have the most flexibility, but also need a clear understanding of the Groovy language, especially to avoid mistakes. For more details, see [[Groovy Rules|User Guide: Groovy Rules]].
 
 # See Also
 
-- [[WHEN-THEN Rules|User-Guide:-Use WHEN-THEN Rules]]
+- [[When-Then Rules|User-Guide:-Use WHEN-THEN Rules]]
 - [[Flow Rules|User-Guide:-Use Flow Rules]]
 - [[Groovy Rules|User Guide: Groovy Rules]]
 - [[Manager UI|User-Guide:-Manager-UI]]
