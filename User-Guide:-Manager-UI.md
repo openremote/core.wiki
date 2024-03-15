@@ -80,9 +80,13 @@ Once you create an Agent, the agent page will display the relevant attributes, r
 
 Some Agents have auto discovery (e.g. Z-wave) or use configuration files (e.g. KNX and Velbus). The Agent page will show a discovery button or a file selector. Once set correctly the Agent will also create an additional asset/attribute structure for all discovered or configured assets. 
 
-<kbd>![](https://github.com/openremote/Documentation/blob/master/manuscript/figures/Manager%20-%20Create%20Agent.png)</kbd>
-<kbd>![](https://github.com/openremote/Documentation/blob/master/manuscript/figures/Manager%20-%20Agent%20Page.png)</kbd>
+<kbd>![](https://github.com/openremote/openremote/assets/11444149/ad04a59e-fb23-44f1-b7ff-382359d263a6)</kbd>
+<kbd>![](https://github.com/openremote/openremote/assets/11444149/09832a19-8464-4406-9cbe-08e4239e013a)</kbd>
 _Figure 5. Creating an Agent, using the HTTP Agent (top) creates the Agent asset page (bottom)_
+
+![Manager - Create Agent](https://github.com/openremote/openremote/assets/11444149/ad04a59e-fb23-44f1-b7ff-382359d263a6)
+![Manager - Agent Page](https://github.com/openremote/openremote/assets/11444149/09832a19-8464-4406-9cbe-08e4239e013a)
+
 
 Note that you can also connect to OpenRemote through the Manager APIs without using the UI, see the [paragraph: Manager APIs](#manager-apis).
 
