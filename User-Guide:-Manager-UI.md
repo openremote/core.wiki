@@ -84,10 +84,6 @@ Some Agents have auto discovery (e.g. Z-wave) or use configuration files (e.g. K
 <kbd>![](https://github.com/openremote/openremote/assets/11444149/09832a19-8464-4406-9cbe-08e4239e013a)</kbd>
 _Figure 5. Creating an Agent, using the HTTP Agent (top) creates the Agent asset page (bottom)_
 
-![Manager - Create Agent](https://github.com/openremote/openremote/assets/11444149/ad04a59e-fb23-44f1-b7ff-382359d263a6)
-![Manager - Agent Page](https://github.com/openremote/openremote/assets/11444149/09832a19-8464-4406-9cbe-08e4239e013a)
-
-
 Note that you can also connect to OpenRemote through the Manager APIs without using the UI, see the [paragraph: Manager APIs](#manager-apis).
 
 ## Link agents and assets
@@ -119,14 +115,14 @@ Note that you need to add the configuration item 'Rule state' to both the attrib
 
 When-Then rules use conditions set for attributes to trigger an action for another attribute. The actions do not only include controlling assets, but can also be used to send e-mails or push notifications to mobile apps (using the OpenRemote consoles), or use web hooks. 
 
-<kbd>![](https://github.com/openremote/Documentation/blob/master/manuscript/figures/Manager%20-%20Rules%20(2-2).png)</kbd>
+<kbd>![](https://github.com/openremote/openremote/assets/11444149/9f4a59b4-93ff-495a-956a-335ed957a67e)</kbd>
 _Figure 7. A When-Then example, which shows how, on the When-side an asset type can be selected, while on the Then-side the action, in this case a push notification, is defined._
 
 The frequency on which rules trigger as well as a timer schedule can be set. 
 The rule frequency, a dropdown on the upper right of each 'Then' panel defines how frequent a rule can trigger. For example 'Always' means every time the  condition is triggered, but only after the condition has been false (so not continuously on being true).
 The scheduler (right next to the name field of the rule) lets you set an occurrence period as well as repeat that occurrence.
 
-<kbd>![](https://github.com/openremote/Documentation/blob/master/manuscript/figures/Manager%20-%20Rules%20scheduling%20(2-2).png)</kbd>
+<kbd>![](https://github.com/openremote/openremote/assets/11444149/88527cb1-ad34-4552-af33-989fb4a2ff9d)</kbd>
 _Figure 8. The Rules trigger frequency (right) as well as time scheduler (left) defines when rules are triggered and active. The scheduled example sets the rule to be active until June 20 2022, only on weekdays._
 
 See the [When-Then rules](https://github.com/openremote/openremote/wiki/User-Guide%3A-Use-When-Then-Rules) wiki for more details. 
@@ -135,14 +131,14 @@ See the [When-Then rules](https://github.com/openremote/openremote/wiki/User-Gui
 
 Flow rules can be used to fill (new) attributes with processed other attributes. In the visual editor you can use `Input` (blue), `Processor` (green), and `Output` (purple) nodes, and wire them up. See the wiki [Flow Rules](https://github.com/openremote/openremote/wiki/User-Guide%3A-Use-Flow-Rules) for more details.
 
-<kbd>![](https://github.com/openremote/Documentation/blob/master/manuscript/figures/Manager%20-%20Rules%20Flow.png)</kbd>
+<kbd>![](https://github.com/openremote/openremote/assets/11444149/3ae6b371-ac4c-4d02-8d95-b4aaf4ebfba4)</kbd>
 _Figure 9. Flow rules to process data_
 
 ## Groovy Rules
 
 Groovy rules are intended for more advanced processing and automation (see an example in figure 10). For more information see [[Groovy Rules|User-Guide:-Groovy Rules]].
 
-<kbd>![](https://github.com/openremote/Documentation/blob/master/manuscript/figures/Manager%20-%20Rules%20Groovy.png)</kbd>
+<kbd>![](https://github.com/openremote/openremote/assets/11444149/2d5c3fc3-0d7a-47bc-98b7-ad56be47d6ca)</kbd>
 _Figure 10. Groovy rules for more advanced processing, logic or automation_
 
 ## Global versus Realm Rules
@@ -172,8 +168,8 @@ Admin users of the 'Master' realm see the Realm selector on the top right to swi
 
 You can link multiple instances of OpenRemote (as Edge Gateways) to a single Central instance of OpenRemote. The Gateways will be visible in the Central manager to create a single point of remote access and data collection. The Edge Gateways function each connect to their local assets and run independently with their own rules.
 See the [Edge Gateway documentation](https://github.com/openremote/openremote/wiki/User-Guide%3A-Edge-Gateway) for more details.
- 
-<kbd>![](https://github.com/openremote/Documentation/blob/master/manuscript/figures/Manager%20-%20Interconnect%20(2).png)</kbd>
+
+<kbd>![](https://github.com/openremote/openremote/assets/11444149/4100734b-5543-4cf2-a56e-16558a5c0215)</kbd>
 _Figure 13. Several OpenRemote instances can be interconnected, e.g. connecting multiple instances on edge gateways to one central cloud hosted instance. The Manager Interconnect page, used at the edge instances (left) uses the keys which are created on the central instance by adding Edge gateway Assets (right)._
 
 ## Languages
