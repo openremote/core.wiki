@@ -28,7 +28,7 @@ _Figure 2. An asset of the type 'environment'_
 
 With the correct permissions (not available in the demo, you'll need your own [installation](https://github.com/openremote/openremote/blob/master/README.md)), you can create a new asset on the Assets page by clicking the `+` in the header of the asset tree. This will open a modal that shows the available asset types. When you select one you will see the attributes and optional attributes. Optional attributes can be added by selecting them in this modal. You can set or change its parent by selecting the upper right pencil and selecting an asset in the asset tree. Click `Add` to create the asset.
 
-<kbd>![](https://github.com/openremote/Documentation/blob/master/manuscript/figures/Manager%20-%20Create%20Asset-Parent.png)</kbd>
+<kbd>![](https://github.com/openremote/openremote/assets/11444149/47a708f1-8f1a-46c3-9cf6-7b18c9705e0f)</kbd>
 _Figure 3. Creating an asset of the type 'environment' with the Building selected as parent_
 
 Often you will want to add or configure attributes to define how they are used in the system, e.g. get values through agent link, make the attribute available in rules, or format its value. We'll explain how that works next.
@@ -37,7 +37,7 @@ Often you will want to add or configure attributes to define how they are used i
 
 On the Assets page enable `Edit asset` (on the top middle of the page) which changes the view to a list of all the assets attributes. Click `+ Add attribute` at the bottom of the list of attributes. In the modal you can choose optional attributes already associated with the asset type of the asset, or you can create a `custom attribute`. The custom attributes should be given a `camelCase` name, which will automatically be translated to Sentence case with spaces. You can create attributes of prepared value types that are known by the system.
 
-<kbd>![](https://github.com/openremote/Documentation/blob/master/manuscript/figures/Manager%20-%20Add%20attribute.png)</kbd>
+<kbd>![](https://github.com/openremote/openremote/assets/11444149/2f122029-94b3-493b-ac25-41a35553b902)</kbd>
 _Figure 4. The Asset view in 'Edit mode' while adding an attribute_
 
 ## Configure attributes
