@@ -44,6 +44,4 @@ Your rule is finished! Every weekday the rule will check if both conditions are 
 # See Also
 
 - [[Create Rules|User-Guide:-Create Rules]]
-- [[Create Groovy Rules|User-Guide:-Create Rules with Groovy Editor]]
-- [[Use Flow Rules|User-Guide:-Use Flow Rules]]
-- [[Manager UI Guide|User-Guide:-Manager-UI]]
+- [[Manager UI|User-Guide:-Manager-UI]]
