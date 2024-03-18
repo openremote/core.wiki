@@ -1,21 +1,22 @@
-OpenRemote has its own rules engine which can be used for a wide range of functions, from simple linking of attributes, to complex rules based algorithms for eg. predictive models. There are 3 different types of rules scripting languages, all with their own purpose. We'll describe them here and refer to a dedicated Wiki for each type.
+OpenRemote has its own rules engine that can be utilized for a broad spectrum of tasks, ranging from simple attribute linking to complex algorithms, such as predictive models. There are three different types of rules you can choose from: When-Then Rules , Flow Rules and Groovy Rules. On this page you will find a brief description of each type, along with references to their dedicated pages for more details and examples.
 
-Rules can be built within global rulesets, allowing them to use any attribute across the different realms. Alternatively, if you select a specific realm or asset, the ruleset will only be able to use rules with attributes within the asset, or any of it child assets.
+You can create global or realm rules. Global rules can access asset attributes across different realms, while realm rules can only access asset attributes within the realm they are created in.
 
-Rules include a scheduler option which allows for rules to be planned and occurrences to be repeated. Rules can also be enabled or disabled.
-![Manager Rules Scheduler](https://github.com/openremote/openremote/assets/11444149/42b1cb36-1812-4e2b-aa88-b03a0824aa85)
+Rules include a scheduler that allows rules to be scheduled and events to be repeated. Rules can also be enabled or disabled manually.
+
+![Manager Rules Scheduler](https://github.com/openremote/openremote/assets/107846439/cc6310f0-6858-46f0-a3a9-6e1db18f8147)
 
 # When-Then Rules
 
-The When-Then Rules object model is intended for application users, to create event based workflow rules, using a front-end UI. It allows you to select any attribute for the left hand side condition and right hand side action. You can additionally send notifications, use timers and use webhooks for actions. For more details, see [[When-Then Rules|User Guide: Use When Then Rules]].
+When-Then Rules are intended for application users to create event-based workflow rules, using a user-friendly UI. Users can select any (allowed) attribute for the left-hand side 'When' condition and right-hand side 'Then' action. Additionally, users can send notifications, utilize timers, and employ webhooks for actions. For more details, see [[When-Then Rules|User Guide: Use When Then Rules]].
 
 # Flow Rules
 
-The Flow Rules model is intended for application users which want to link attributes together, using a conversion. Its main purpose is to allow linking of attributes (eg. a KNX switch with a Velbus light) or processing of attributes to create new 'virtual' attributes (eg. The energy consumption is the sum of three individual sub-meters). For more details, see [[Flow Rules|User Guide: Use Flow Rules]].
+Flow Rules are intended for application users to perform attribute value conversions. The main purpose is to enable the linking of attributes (e.g. a KNX switch with a Velbus light), or to process attributes to generate new 'virtual' attributes (e.g. calculating energy consumption as the sum of three individual sub-meters). For more details, see [[Flow Rules|User Guide: Use Flow Rules]].
 
 # Groovy Rules
 
-Groovy Rules scripting language is available within the (Technical) manager and can be used for complex rules. They have the most flexibility, but also need a clear understanding of the Groovy language, especially to avoid mistakes. For more details, see [[Groovy Rules|User Guide: Groovy Rules]].
+The Groovy Rules scripting editor is available within the (Technical) manager and can be used for complex rules. They have the most flexibility, but also need a clear understanding of the Groovy language, especially to avoid mistakes. For more details, see [[Groovy Rules|User Guide: Groovy Rules]].
 
 # See Also
 
