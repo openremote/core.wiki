@@ -27,10 +27,10 @@ An optimisation asset represents the optimisation service. It will take into acc
 
 We are first adding the (renewable) energy production, by adding a PV solar Asset (Your solar) and a Wind turbine Asset (Your wind). Both need to be added as children of the Optimisation Asset. These assets include a series of standard attributes as shown in figure 2 and 3.
 
-<kbd>![Solar Asset](https://github.com/openremote/openremote/assets/11444149/9df9bd3d-f90a-4d18-9352-254c3a9349e0)</kbd>
+<kbd>![Solar Asset](https://github.com/openremote/openremote/assets/11444149/5ba51ca9-43c2-47c3-a0b3-328251ad8c2e)</kbd>
 _Figure 2. The PV Solar asset (Your solar) with the respective attributes._
 
-<kbd>![Wind Asset](https://github.com/openremote/openremote/assets/11444149/5ba51ca9-43c2-47c3-a0b3-328251ad8c2e)</kbd>
+<kbd>![Wind Asset](https://github.com/openremote/openremote/assets/11444149/9df9bd3d-f90a-4d18-9352-254c3a9349e0)</kbd>
 _Figure 3. The Wind Turbine Asset (Your wind) with the respective attributes._
 
 ### PV Solar Asset
