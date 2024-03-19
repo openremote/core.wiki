@@ -100,14 +100,12 @@ To remove data volumes no longer referenced by a container (deleting ALL persist
 docker volume prune
 ```
 
-## Disconnecting from a remote engine
-
-Once Docker Community edition is installed then you will be connected to your local Docker engine; if you have used docker-machine to connect to a remote engine then you can `disconnect` from that remote engine using the command:
-
+## Revert failed PostgreSQL container auto upgrade
 ```
-docker-machine env -u
+docker exec --rm -it -v or_postgresql-data:/var/lib/postgresql/data --entrypoint=bash openremote/postgresql
+mv -v data/old/* $PGDATA
+rm -r data/new data/old
 ```
-
 
 # Queries
 
