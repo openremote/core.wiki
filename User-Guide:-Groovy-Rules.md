@@ -24,7 +24,7 @@ In this section you can find code templates and corresponding examples on how to
 
 ## Groovy Rule templates:
 * [Group Control Rule](https://github.com/openremote/openremote/blob/master/test/src/test/resources/org/openremote/test/rules/ChildAssetControl.groovy)
-* [Group Summation Rule, coming soon]
+* [Group Summation Rule](https://github.com/openremote/openremote/blob/master/test/src/test/resources/org/openremote/test/rules/GroupSummationRule.groovy)
 ## Example: Group Control
 ![OpenRemote groovy group control example figure](https://github.com/openremote/openremote/assets/107846439/333f1aab-a9d9-40a8-a387-cfc4287b651a)
 _Example: Group Control. The asset group along with the attributes and configuration items used in this example._
@@ -95,7 +95,7 @@ This example demonstrates how to sum attribute values from child assets to the p
 4. Create rule:
    * Select the **Solar Farm** asset and note down its asset ID (the last part of the URL, see above figure)
    * Go to the `Rules` page, click the `+` icon, and select `Groovy`. A basic Groovy Rule example will appear in the code editor, remove this example
-   * Copy the [Group Summation Rule, coming soon] into the code editor
+   * Copy the [Group Summation Rule](https://github.com/openremote/openremote/blob/master/test/src/test/resources/org/openremote/test/rules/GroupSummationRule.groovy) into the code editor
    * In the code editor, replace the asset ID of the `parentAssetId` variable with your **Solar Farm** asset ID
    * Name the rule **Solar Power Summation rule** and click `SAVE`
 
