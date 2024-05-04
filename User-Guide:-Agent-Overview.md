@@ -55,7 +55,7 @@ When writing to linked attributes it can be desirable to insert the written valu
 ```
 [
     {
-        "type": "json",
+        "type": "jsonPath",
         "path": "$..events[?(@.attributeState.ref.name == "targetTemperature")].attributeState.value"
     },
     {
