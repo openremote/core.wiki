@@ -175,7 +175,7 @@ _Figure 13. Several OpenRemote instances can be interconnected, e.g. connecting 
 
 ## Gateway tunnels
 
-On top of the 'Manager Interconnect' functionality, you can remotely access the full Manager UI of the Gateway instances of OpenRemote, by creating Gateway tunnels. Note that you first have to [technically configure the (edge) gateway and central instance of OpenRemote to enable the the tunnelling set-up](https://github.com/openremote/openremote/wiki/Developer-Guide%3A-Gateway-tunnelling-setup).  
+On top of the 'Manager Interconnect' functionality, you can remotely access the full Manager UI of the Gateway instances of OpenRemote, by creating Gateway tunnels. See the [Edge Gateway documentation](https://github.com/openremote/openremote/wiki/User-Guide%3A-Edge-Gateway) for more details.  
 
 <kbd>![](https://github.com/openremote/openremote/assets/11444149/fbdf5712-fefd-408e-acf0-e996cdb8ee3e)</kbd>
 _Figure 14. Creating a gatewat tunnel and opening the manager UI of the remote instance which is connected as a gateway._ 
