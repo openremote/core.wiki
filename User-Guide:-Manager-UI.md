@@ -173,6 +173,11 @@ See the [Edge Gateway documentation](https://github.com/openremote/openremote/wi
 <kbd>![](https://github.com/openremote/openremote/assets/11444149/4100734b-5543-4cf2-a56e-16558a5c0215)</kbd>
 _Figure 13. Several OpenRemote instances can be interconnected, e.g. connecting multiple instances on edge gateways to one central cloud hosted instance. The Manager Interconnect page, used at the edge instances (left) uses the keys which are created on the central instance by adding Edge gateway Assets (right)._
 
+## Gateway tunnels
+
+<kbd>![](https://github.com/openremote/openremote/assets/11444149/4100734b-5543-4cf2-a56e-16558a5c0215)</kbd>
+_Figure 14. Several OpenRemote instances can be interconnected, e.g. connecting multiple instances on edge gateways to one central cloud 
+
 ## Languages
 
 OpenRemote currently supports 8 languages: English, German, French, Spanish, Portuguese, Italian, Chinese, and Dutch.
@@ -182,14 +187,14 @@ OpenRemote currently supports 8 languages: English, German, French, Spanish, Por
 The logs page shows information, warnings and errors of the different activities of OpenRemote. You can use it to understand the behaviour of the whole platform or debug issues, e.g. errors connecting agent with device.
 
 <kbd>![](https://github.com/openremote/openremote/assets/11444149/d7e445f4-a6fe-4e8d-a2ee-809ecbacdc83)</kbd>
-_Figure 14. The Logs page to evaluate system behaviour._
+_Figure 15. The Logs page to evaluate system behaviour._
 
 ## Account
 
 On the Account page you can (re)set you personal information or password. You can also monitor your past sessions or enable 2FA via an Authenticator (default disabled).
 
 <kbd>![](https://github.com/openremote/openremote/assets/11444149/6531c023-496e-4234-889c-7c61a755b8cb)</kbd>
-_Figure 15. The account page with contact details (left) and reset passwords (right)._
+_Figure 16. The account page with contact details (left) and reset passwords (right)._
 
 ## Users and access configuration 
 
@@ -204,14 +209,14 @@ By linking assets to users, the system will understand which users are connected
 When, next to linking an asset to a user, you also set the Realm role to 'Restricted User', users will only have access to the assets they are linked to. Note that you additionally have to indicate on the assets which attributes of the asset they have access to. To do that, set the configuration item 'Access restricted user read/write' on the attribute ([see 'Configure attributes'](https://github.com/openremote/openremote/wiki/User-Guide:-Manager-UI#configure-attributes)). 
 
 <kbd>![](https://github.com/openremote/openremote/assets/11444149/d3f366df-7607-4546-802a-0aece0d25332)</kbd>
-_Figure 16. Creating users for a selected realm, assigning roles. In this example, the user is made a 'restricted user' linked to only 6 assets._
+_Figure 17. Creating users for a selected realm, assigning roles. In this example, the user is made a 'restricted user' linked to only 6 assets._
 
 ## Roles
 
 With the correct permissions, you can create and edit roles. These roles define which parts of the system a user is allowed to Read or Write, e.g. system settings, assets, attributes, map, or rules. Also see the userguide: [Realms, users and roles](https://github.com/openremote/openremote/wiki/User-Guide%3A-Realms%2C-users-and-roles).
 
 <kbd>![](https://github.com/openremote/openremote/assets/11444149/8f94ff1a-ccc5-4aac-a4ac-0b04f333f1f8)</kbd>
-_Figure 17. Roles are made of a set of permissions_
+_Figure 18. Roles are made of a set of permissions_
 
 ## Realms
 
@@ -220,23 +225,23 @@ Only the Master realm Admin user can create `Realms` by accessing the master rea
 You can create a realm by adding a `realmname` name (single word, lower case letters), and a `Friendly name`. You can (temporarily) disable realms, which blocks access for any user.    
 
 <kbd>![](https://github.com/openremote/openremote/assets/11444149/13ddd721-21b0-496f-98c2-fbff619cf82e)</kbd>
-_Figure 18. Realms can be created to manage multiple independent projects within one OpenRemote instance_
+_Figure 19. Realms can be created to manage multiple independent projects within one OpenRemote instance_
 
 Also see the userguide: [Realms, users and roles](https://github.com/openremote/openremote/wiki/User-Guide%3A-Realms%2C-users-and-roles).
 
 ## Auto provisioning of devices
 
-If you are an OEM, developing and producing your own hardware, you can provision your devices and OpenRemote to automatically have your devices connecting, once they get online. Using certificates (we currently support X.509) your devices will register and automatically generate and connect to an asset of a defined type in the OpenRemote Manager (see figure 18). For details, check out the wiki about ['Auto provisioning'](https://github.com/openremote/openremote/wiki/User-Guide%3A-Auto-Provisioning).
+If you are an OEM, developing and producing your own hardware, you can provision your devices and OpenRemote to automatically have your devices connecting, once they get online. Using certificates (we currently support X.509) your devices will register and automatically generate and connect to an asset of a defined type in the OpenRemote Manager (see figure 20). For details, check out the wiki about ['Auto provisioning'](https://github.com/openremote/openremote/wiki/User-Guide%3A-Auto-Provisioning).
 
 <kbd>![](https://github.com/openremote/openremote/assets/11444149/20e8ef89-fc7b-43f6-928e-dc2fb7448389)</kbd>
-_Figure 19. Auto provisioning of devices_
+_Figure 20. Auto provisioning of devices_
 
 ## Appearance
 
 You can restyle any realm in OpenRemote as well as adjust the map views (go to settings/appearance). You can change the logo's, use different colours, change the title and default language, or set and change the menu items. For adding map layers you can add GeoJSON files (created e.g. with https://geojson.io/). More advanced settings like visible asset and agent types on the asset and rules page, can be configured directly in a JSON file. For the options available in the JSON file and an example, check out [Configuring the Manager UI](https://github.com/openremote/openremote/wiki/User-Guide%3A-Configuring-the-Manager-UI). For the maps you can set the centerpoint, zoom levels and boundaries.
 
 <kbd>![](https://user-images.githubusercontent.com/11444149/208919454-f3b2c100-04a4-4148-9779-f55f06c136c0.png)</kbd>
-_Figure 20. Appearance settings allow white labeling of your OpenRemote manager_
+_Figure 21. Appearance settings allow white labeling of your OpenRemote manager_
 
 # Manager APIs
 
@@ -247,7 +252,7 @@ The Manager APIs let you interact with OpenRemote without using the UI. This can
 Service users can be created on the `Users` page, and selecting `Add user` in the `Service user` panel (see figure 21). The `Username` (ClientID) can be set using letters, dashes, and numbers, while the `Secret` will be generated automatically once saved. Note that you also select the role(s).
 
 <kbd>![](https://github.com/openremote/openremote/assets/11444149/704fd23a-c1c5-4b4a-a569-40334a5ba2a0)</kbd>
-_Figure 21. Creating service users, with Username, Secret and Roles for a selected Realm_
+_Figure 22. Creating service users, with Username, Secret and Roles for a selected Realm_
 
 ## HTTP, MQTT, and Websocket
 
