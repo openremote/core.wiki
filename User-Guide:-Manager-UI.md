@@ -167,7 +167,7 @@ Admin users of the 'Master' realm see the Realm selector on the top right to swi
 
 ## Manager interconnect
 
-You can link multiple instances of OpenRemote (as Edge Gateways) to a single Central instance of OpenRemote. The Gateways will be visible in the Central manager to create a single point of remote access and data collection. The Edge Gateways function each connect to their local assets and run independently with their own rules.
+You can link multiple instances of OpenRemote (as Gateways) to a single Central instance of OpenRemote by creating a Gateway asset in the central instance and linking the Gateway instance of OpenRemote, using the 'Manager interconnect' function. The Gateway in the central instances will show the assets of the linked Gateway instance of OpenRemote, as children of the Gateway asset and will enable bidirectional communication with its attributes.
 See the [Edge Gateway documentation](https://github.com/openremote/openremote/wiki/User-Guide%3A-Edge-Gateway) for more details.
 
 <kbd>![](https://github.com/openremote/openremote/assets/11444149/4100734b-5543-4cf2-a56e-16558a5c0215)</kbd>
@@ -175,8 +175,10 @@ _Figure 13. Several OpenRemote instances can be interconnected, e.g. connecting 
 
 ## Gateway tunnels
 
-<kbd>![](https://github.com/openremote/openremote/assets/11444149/4100734b-5543-4cf2-a56e-16558a5c0215)</kbd>
-_Figure 14. Several OpenRemote instances can be interconnected, e.g. connecting multiple instances on edge gateways to one central cloud 
+On top of the 'Manager Interconnect' functionality, you can remotely access the full Manager UI of the Gateway instances of OpenRemote, by creating Gateway tunnels. Note that you first have to [technically configure the (edge) gateway and central instance of OpenRemote to enable the the tunnelling set-up](https://github.com/openremote/openremote/wiki/Developer-Guide%3A-Gateway-tunnelling-setup).  
+
+<kbd>![](https://github.com/openremote/openremote/assets/11444149/fbdf5712-fefd-408e-acf0-e996cdb8ee3e)</kbd>
+_Figure 14. Creating a gatewat tunnel and opening the manager UI of the remote instance which is connected as a gateway. 
 
 ## Languages
 
