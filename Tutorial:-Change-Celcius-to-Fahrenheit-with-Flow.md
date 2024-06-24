@@ -1,3 +1,10 @@
+> [!NOTE]  
+> This wiki page has been migrated to the following documentation page:
+>
+> https://docs.openremote.io/docs/tutorials/change-celsius-to-fahrenheit-with-flow
+>
+> Please update your bookmarks.
+
 An example for converting an attribute value, using the Flow editor is the conversion from temperature Celsius into Fahrenheit.
 
 First of all create the attribute you want to show the temperature in Fahrenheit. Note that you have to add the configuration item “Rule state” to be able to use it in the flow editor. In the example we also:
