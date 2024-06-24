@@ -1,3 +1,10 @@
+> [!NOTE]  
+> This wiki page has been migrated to the following documentation page:
+>
+> https://docs.openremote.io/docs/user-guide/agents-protocols/bluetooth-mesh
+>
+> Please update your bookmarks.
+
 Connect to a Bluetooth Mesh network via a Bluetooth Mesh proxy. Note that only linux docker host systems with a `bluez` protocol stack is supported.
 
 Make sure that the file `docker-compose.yml` contains the following configuration settings:
