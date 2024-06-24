@@ -1,3 +1,10 @@
+> [!NOTE]  
+> This wiki page has been migrated to the following documentation page:
+>
+> https://docs.openremote.io/docs/developer-guide/adding-widgets-on-insights
+>
+> Please update your bookmarks.
+
 # Manager UI
 The Insights page allows you to create multiple dashboards within the Manager UI.<br />
 Using widgets you are able to customize what data to visualize, and how it should appear on the dashboard.<br />
