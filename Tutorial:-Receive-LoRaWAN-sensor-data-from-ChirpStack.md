@@ -1,3 +1,10 @@
+> [!NOTE]  
+> This wiki page has been migrated to the following documentation page:
+>
+> https://docs.openremote.io/docs/tutorials/receive-lorawan-sensor-data-from-chirpstack
+>
+> Please update your bookmarks.
+
 [ChirpStack](https://www.chirpstack.io/) is an open source LoRaWAN network server stack. This tutorial explains how to receive LoRaWAN sensor data via ChirpStack using the [MQTT Agent](./User-Guide%3A-MQTT-Agent). The tutorial is based on the [Dragino LHT65](https://www.dragino.com/products/temperature-humidity-sensor/item/151-lht65.html) LoRaWAN sensor device as an example.
 
 ## Install and start ChirpStack
