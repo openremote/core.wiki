@@ -1,3 +1,10 @@
+> [!NOTE]  
+> This wiki page has been migrated to the following documentation page:
+>
+> https://docs.openremote.io/docs/developer-guide/working-on-ui-and-apps
+>
+> Please update your bookmarks.
+
 ## Overview
 Front end applications are [webcomponent](https://www.webcomponents.org/) based using the [lit](https://lit.dev/) library and [Material Design](https://material.io/components?platform=web) for styling. We use a combination of Polymer LIT, Material Design and our own OpenRemote elements. The UI components are [published on NPM](https://www.npmjs.com/~openremote). The applications themselves are composed of our re-usable modular UI components which can be found in the code base in the [ui/component](https://github.com/openremote/openremote/tree/master/ui/component) folder, these are also published to [NPM](https://www.npmjs.com/~openremotedeveloper).
 
