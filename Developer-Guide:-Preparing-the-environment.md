@@ -1,3 +1,10 @@
+> [!NOTE]  
+> This wiki page has been migrated to the following documentation page:
+>
+> https://docs.openremote.io/docs/developer-guide/preparing-the-environment
+>
+> Please update your bookmarks.
+
 To build OpenRemote projects, you have to first prepare the environment on your developer workstation or build machine. Alternatively you can use a [docker image with tooling](#docker-image-with-tooling).
 
 Ensure you have installed and configured the following tools:
