@@ -1,3 +1,10 @@
+> [!NOTE]  
+> This wiki page has been migrated to the following documentation page:
+>
+> https://docs.openremote.io/docs/developer-guide/installing-and-using-docker
+>
+> Please update your bookmarks.
+
 All OpenRemote projects are delivered as Docker images that support `linux/aarch64` and `linux/amd64`, you'll need a Docker host to run containers and service stacks.
 
 ## Local Engine
