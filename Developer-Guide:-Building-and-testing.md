@@ -1,3 +1,10 @@
+> [!NOTE]  
+> This wiki page has been migrated to the following documentation page:
+>
+> https://docs.openremote.io/docs/developer-guide/building-and-testing
+>
+> Please update your bookmarks.
+
 ## Building
 
 Ensure you have prepared your environment as described [here](./Developer-Guide%3A-Preparing-the-environment).
