@@ -1,3 +1,10 @@
+> [!NOTE]  
+> This wiki page has been migrated to the following documentation page:
+>
+> https://docs.openremote.io/docs/developer-guide/licensing-guidelines-for-contributors
+>
+> Please update your bookmarks.
+
 All projects should include a `LICENSE.txt` text file in the root folder. This file should also be in the root of any distributed archive/ZIP file.
 
 The `LICENSE.txt` file contains the whole text of the AGPL/GPL (or whatever license we think is appropriate for the project), and attribution for licenses of all components used in that project. Attribution means you add the name of the included component/project, and under which license it is used. You should also include the text of each dependent license.
