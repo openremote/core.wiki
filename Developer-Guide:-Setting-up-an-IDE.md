@@ -1,3 +1,10 @@
+> [!NOTE]  
+> This wiki page has been migrated to the following documentation page:
+>
+> https://docs.openremote.io/docs/developer-guide/setting-up-an-ide
+>
+> Please update your bookmarks.
+
 This guide helps you set up an environment with an IDE when you are done [[Preparing the environment|Developer Guide: Preparing the environment]], so you can work comfortably on the Manager backend services.
 
 This is not necessary if you prefer [[Working on the UI|Developer Guide: UI apps and components]] only, any file manager and text editor will suffice.
