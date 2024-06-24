@@ -1,3 +1,10 @@
+> [!NOTE]  
+> This wiki page has been migrated to the following documentation page:
+>
+> https://docs.openremote.io/docs/developer-guide/data-migration
+>
+> Please update your bookmarks.
+
 Sometimes it is desirable to bulk edit existing assets (add/remove attributes and/or configuration items) rather than wiping the DB and starting again.
 
 DB migration scripts can be used to perform these migrations but also raw SQL can be used to make such alterations.
