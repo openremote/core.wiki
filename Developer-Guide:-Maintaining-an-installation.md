@@ -1,3 +1,10 @@
+> [!NOTE]  
+> This wiki page has been migrated to the following documentation page:
+>
+> https://docs.openremote.io/docs/developer-guide/maintaining-an-installation
+>
+> Please update your bookmarks.
+
 ## Monitoring
 
 Tail log output of all containers with `docker-compose -p openremote -f profile/demo.yml logs -f`.
