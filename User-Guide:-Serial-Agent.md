@@ -1,3 +1,10 @@
+> [!NOTE]  
+> This wiki page has been migrated to the following documentation page:
+>
+> https://docs.openremote.io/docs/user-guide/agents-protocols/serial
+>
+> Please update your bookmarks.
+
 Connect to a Serial Server.
 
 Make sure that the device mapping for the `manager` docker container in the file `docker-compose.yml` looks like the following:
