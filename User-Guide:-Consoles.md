@@ -1,3 +1,10 @@
+> [!NOTE]  
+> This wiki page has been migrated to the following documentation page:
+>
+> https://docs.openremote.io/docs/user-guide/manager-ui/on-mobile
+>
+> Please update your bookmarks.
+
 The OpenRemote Manager including the Insights dashboards, are responsive and can be used on mobile devices. We have an OpenRemote app in the Apple and Google stores which can be used as well. To make use of the services of mobile devices (e.g. location service and push notifications) you have to build your own app, using the project source code.
 
 ![Creating dashboard apps OpenRemote](https://github.com/openremote/openremote/assets/11444149/bcd2dd9e-624f-425a-b5a9-74e76b3da068)
