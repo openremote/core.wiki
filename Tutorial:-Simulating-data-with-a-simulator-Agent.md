@@ -1,3 +1,10 @@
+> [!NOTE]  
+> This wiki page has been migrated to the following documentation page:
+>
+> https://docs.openremote.io/docs/tutorials/simulating-data-in-attribute
+>
+> Please update your bookmarks.
+
 If you don't have a data connection running yet or want to simulate the behaviour of an attribute, you can use the Simulator Agent to replay data. To do that, take the following steps:
 1. Add the 'Simulator Agent' to your system.
 2. Add the configuration 'Agent link' to the attribute you want to replay data for.
