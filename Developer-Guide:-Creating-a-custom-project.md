@@ -1,3 +1,10 @@
+> [!NOTE]  
+> This wiki page has been migrated to the following documentation page:
+>
+> https://docs.openremote.io/docs/developer-guide/creating-a-custom-project
+>
+> Please update your bookmarks.
+
 ## Quickstart
 We have a repo which can be used as a template for a custom project; simply clone the [custom-project](https://github.com/openremote/custom-project) repo and start adding your custom code; see the [Endpoints and file paths](./Architecture%3A-Manager-endpoints-and-file-paths) documentation to understand how to override the various parts of the system.
 
