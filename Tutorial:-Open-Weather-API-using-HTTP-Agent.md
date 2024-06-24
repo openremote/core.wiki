@@ -1,3 +1,10 @@
+> [!NOTE]  
+> This wiki page has been migrated to the following documentation page:
+>
+> https://docs.openremote.io/docs/tutorials/open-weather-api-using-http-agent
+>
+> Please update your bookmarks.
+
 This tutorial explains how to connect to the [Open Weather Map](https://openweathermap.org/) API using the [Http Agent](./User-Guide%3A-HTTP-Agent) and is based on the basic environment described in the quick start. 
 
 ## Prerequisites
