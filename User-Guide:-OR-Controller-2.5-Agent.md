@@ -1,3 +1,10 @@
+> [!NOTE]  
+> This wiki page has been migrated to the following documentation page:
+>
+> https://docs.openremote.io/docs/user-guide/agents-protocols/disabled-protocols/or-controller-2.5-agent
+>
+> Please update your bookmarks.
+
 **NOTE: THIS PROTOCOL IS DISABLED BY DEFAULT AS IT IS NOT MAINTAINED, IF YOU ARE INTERESTED IN THIS PROTOCOL THEN PLEASE GET IN TOUCH `developers[at]openremote.io`.**
 
 Controller Protocol is intended to connect an OpenRemote Controller 2.5 to an OpenRemote Manager 3.0. 
