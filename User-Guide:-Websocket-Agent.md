@@ -1,3 +1,10 @@
+> [!NOTE]  
+> This wiki page has been migrated to the following documentation page:
+>
+> https://docs.openremote.io/docs/user-guide/agents-protocols/websocket-agent
+>
+> Please update your bookmarks.
+
 Connect to a Websocket (`ws`/`wss`) Server.
 
 ## Agent configuration
