@@ -1,3 +1,10 @@
+> [!NOTE]  
+> This wiki page has been migrated to the following documentation page:
+>
+> https://docs.openremote.io/docs/user-guide/deploying/openremote-cli
+>
+> Please update your bookmarks.
+
 The ```openremote-cli``` (or ```or``` for short) is a command line tool that can be used for deploying the OpenRemote stack, note that this tool is still in `beta`.
 
 Prerequisites: 
