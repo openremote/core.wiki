@@ -1,3 +1,10 @@
+> [!NOTE]  
+> This wiki page has been migrated to the following documentation page:
+>
+> https://docs.openremote.io/docs/user-guide/deploying/aws-cloudformation
+>
+> Please update your bookmarks.
+
 # AWS CloudFormation
 
 The CloudFormation template can be found at [cloudformation-standard.yml](../blob/master/.ci_cd/aws/cloudformation-standard.yml).
