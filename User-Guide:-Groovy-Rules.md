@@ -1,3 +1,10 @@
+> [!NOTE]  
+> This wiki page has been migrated to the following documentation page:
+>
+> https://docs.openremote.io/docs/user-guide/rules-and-forecasting/groovy-rules
+>
+> Please update your bookmarks.
+
 Groovy Rules are written in Groovy, a programming language that can seamlessly work together with Java. These rules are capable of performing any task that OpenRemote allows rules to do and are intended for scenarios too complex to be defined by [[When-Then Rules|User-Guide:-Use WHEN-THEN Rules]] or [[Flow Rules|User-Guide:-Use Flow Rules]]. Users with programming experience may prefer to write rules in Groovy, regardless of their complexity.
 
 Groovy Rules can be created in the technical manager and have to be written manually. The following sections give more information on how to create your own Groovy Rules.
