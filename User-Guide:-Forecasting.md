@@ -1,3 +1,10 @@
+> [!NOTE]  
+> This wiki page has been migrated to the following documentation page:
+>
+> https://docs.openremote.io/docs/user-guide/rules-and-forecasting/forecasting
+>
+> Please update your bookmarks.
+
 OpenRemote includes a time series forecasting method for attributes, based on weighted exponential averaging, which is explained here.
 
 Additional energy domain specific forecasting for power generation of solar panels and wind turbines are explained in the [Tutorial: Create your Energy Management System](https://github.com/openremote/openremote/wiki/Tutorial%3A-Create-your-Energy-Management-System).
