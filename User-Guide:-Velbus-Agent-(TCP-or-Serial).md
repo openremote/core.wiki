@@ -1,3 +1,10 @@
+> [!NOTE]  
+> This wiki page has been migrated to the following documentation page:
+>
+> https://docs.openremote.io/docs/user-guide/agents-protocols/velbus
+>
+> Please update your bookmarks.
+
 Connect to a [Velbus](https://www.velbus.eu/) network using either of the following implementations:
 
 * Direct RS232/Serial using `VMBRSUSB` or `VMB1USB` - [Velbus Serial Agent](https://github.com/openremote/openremote/blob/master/agent/src/main/java/org/openremote/agent/protocol/velbus/VelbusSerialAgent.java) (Requires a `device` mapping for `manager` docker container)
