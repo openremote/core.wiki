@@ -1,6 +1,6 @@
 # [[Home]]
 
-* [[Quick Start|https://github.com/openremote/openremote/blob/master/README.md]]
+* [[Quick Start|https://docs.openremote.io/docs/quick-start]]
 
 ## User Guide
 
