@@ -1,3 +1,10 @@
+> [!NOTE]  
+> This wiki page has been migrated to the following documentation page:
+>
+> https://docs.openremote.io/docs/architecture/security
+>
+> Please update your bookmarks.
+
 ## Realm clients
 For each realm created within the Manager (via UI, provisioning code or REST API) a client called `openremote` is automatically created and all the roles defined in [ClientRole](https://github.com/openremote/openremote/blob/master/model/src/main/java/org/openremote/model/security/ClientRole.java) are automatically added to this client.
 
