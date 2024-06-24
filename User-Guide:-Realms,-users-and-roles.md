@@ -1,3 +1,10 @@
+> [!NOTE]  
+> This wiki page has been migrated to the following documentation page:
+>
+> https://docs.openremote.io/docs/user-guide/identity-and-security/realms-users-and-roles
+>
+> Please update your bookmarks.
+
 Authentication and Authorization in the OpenRemote stack is powered by the [Keycloak](https://www.keycloak.org/) `OpenID Connect Provider` and utilises `OAuth 2.0`. Generally within in an instance of the `OpenRemote` stack the `Keycloak` server is accessible at: `/auth` but should only be used by advanced users that know what they're doing as **you can completely break your instance**.
 
 ## Realms
