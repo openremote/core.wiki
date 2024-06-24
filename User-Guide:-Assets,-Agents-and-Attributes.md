@@ -1,3 +1,10 @@
+> [!NOTE]  
+> This wiki page has been migrated to the following documentation page:
+>
+> https://docs.openremote.io/docs/user-guide/assets-and-attributes/assets-agents-and-attributes
+>
+> Please update your bookmarks.
+
 ## Assets
 An asset is a digital representation of a physical or logical `Thing` (this is the `Thing` in Internet of Things). An asset is always attached to a realm, so data is not shared between realms so each realm is considered to be a silo. Assets are persisted. `OpenRemote` stores your current asset status in its database, and manages it in rules and flows. This collectively is called the context of your `OpenRemote` system.
 
