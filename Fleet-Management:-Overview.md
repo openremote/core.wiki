@@ -1,1 +1,6 @@
-For users interested in a Fleet Management application with OpenRemote, we have created a separate 'custom project' with additional wiki documentation. See [the OpenRemote Fleet Management Custom project](https://github.com/openremote/fleet-management/wiki). 
+> [!NOTE]  
+> This wiki page has been migrated to the following documentation page:
+>
+> https://docs.openremote.io/docs/user-guide/domains/fleet-management
+>
+> Please update your bookmarks.

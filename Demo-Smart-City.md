@@ -1,1 +1,6 @@
-This page moved to [Manager UI](https://github.com/openremote/openremote/wiki/User-Guide%3A-Manager-UI)
+> [!NOTE]  
+> This wiki page has been migrated to the following documentation page:
+>
+> https://docs.openremote.io/docs/user-guide/manager-ui
+>
+> Please update your bookmarks.
